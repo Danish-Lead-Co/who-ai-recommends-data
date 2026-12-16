@@ -1,0 +1,2464 @@
+category_slug,firm,answers_naming,answers_measured,share_of_answers,engines_naming,chatgpt,gemini,copilot,google_ai_mode,google_ai_overviews
+managed-it-service-providers,Dataprise,33,56,0.589,5,9,8,4,7,5
+managed-it-service-providers,Ntiva,29,56,0.518,5,9,5,3,7,5
+managed-it-service-providers,Thrive,14,56,0.250,4,6,4,2,2,0
+managed-it-service-providers,Integris,14,56,0.250,5,5,4,1,1,3
+managed-it-service-providers,Corsica Technologies,14,56,0.250,5,3,3,4,1,3
+managed-it-service-providers,NexusTek,11,56,0.196,3,5,3,3,0,0
+managed-it-service-providers,Synoptek,10,56,0.179,4,0,2,1,5,2
+managed-it-service-providers,All Covered,9,56,0.161,5,1,2,1,2,3
+managed-it-service-providers,Accenture,7,56,0.125,4,3,1,2,0,1
+managed-it-service-providers,Net at Work,6,56,0.107,4,0,1,1,3,1
+managed-it-service-providers,Corporate Technologies,6,56,0.107,3,0,1,0,2,3
+managed-it-service-providers,Logically,5,56,0.089,4,1,2,1,1,0
+managed-it-service-providers,Cognizant,5,56,0.089,3,2,1,2,0,0
+managed-it-service-providers,TeamLogic IT,4,56,0.071,2,1,0,0,3,0
+managed-it-service-providers,CompassMSP,4,56,0.071,3,1,2,1,0,0
+managed-it-service-providers,Electric,4,56,0.071,2,0,3,1,0,0
+managed-it-service-providers,Cortavo,4,56,0.071,2,0,2,2,0,0
+managed-it-service-providers,NTT Data,4,56,0.071,3,1,0,1,0,2
+managed-it-service-providers,Capgemini,4,56,0.071,2,2,0,2,0,0
+managed-it-service-providers,IT GOAT,3,56,0.054,2,0,1,0,0,2
+managed-it-service-providers,Gart Solutions,3,56,0.054,2,0,1,2,0,0
+managed-it-service-providers,N-iX,3,56,0.054,2,0,1,2,0,0
+managed-it-service-providers,TPx Communications,3,56,0.054,2,1,2,0,0,0
+managed-it-service-providers,IBM,3,56,0.054,3,1,0,1,0,1
+managed-it-service-providers,Uprite Services,3,56,0.054,3,1,1,0,1,0
+managed-it-service-providers,Andromeda,3,56,0.054,3,1,1,0,0,1
+managed-it-service-providers,Kyndryl,3,56,0.054,3,1,1,1,0,0
+managed-it-service-providers,Red River,3,56,0.054,3,0,1,1,0,1
+managed-it-service-providers,CMIT Solutions,3,56,0.054,2,0,2,0,1,0
+managed-it-service-providers,Charles IT,2,56,0.036,1,0,2,0,0,0
+managed-it-service-providers,Intelligent Technical Solutions,2,56,0.036,1,0,0,0,2,0
+managed-it-service-providers,SoftServe,2,56,0.036,1,0,0,2,0,0
+managed-it-service-providers,Insight,2,56,0.036,2,1,0,0,0,1
+managed-it-service-providers,CBIZ,2,56,0.036,2,0,1,0,1,0
+managed-it-service-providers,TPx,2,56,0.036,2,1,0,0,1,0
+managed-it-service-providers,Miles IT,2,56,0.036,2,0,1,1,0,0
+managed-it-service-providers,Nordic,2,56,0.036,2,0,1,1,0,0
+managed-it-service-providers,Managed Solution,2,56,0.036,1,0,2,0,0,0
+managed-it-service-providers,AeroDefense Solutions,2,56,0.036,2,0,1,1,0,0
+managed-it-service-providers,Legacy Systems Integrators,2,56,0.036,2,0,1,1,0,0
+managed-it-service-providers,LeadingIT,2,56,0.036,2,1,0,0,0,1
+managed-it-service-providers,CDW,2,56,0.036,1,2,0,0,0,0
+managed-it-service-providers,DXC Technology,2,56,0.036,2,1,0,0,1,0
+managed-it-service-providers,SHI International,2,56,0.036,1,2,0,0,0,0
+managed-it-service-providers,NWN Corporation,2,56,0.036,1,2,0,0,0,0
+managed-it-service-providers,Wipro,2,56,0.036,2,0,0,1,1,0
+managed-it-service-providers,NetGain Technologies,2,56,0.036,2,0,1,1,0,0
+managed-it-service-providers,Exigent Technologies,2,56,0.036,2,0,0,1,0,1
+managed-it-service-providers,Rackspace Technology,2,56,0.036,2,1,0,0,1,0
+managed-it-service-providers,centrexIT,1,56,0.018,1,0,1,0,0,0
+managed-it-service-providers,HBS,1,56,0.018,1,0,1,0,0,0
+managed-it-service-providers,Logicalis,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,Impact Networking,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,Corsica Tech,1,56,0.018,1,0,1,0,0,0
+managed-it-service-providers,ITGix,1,56,0.018,1,0,1,0,0,0
+managed-it-service-providers,Resultant,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Magna5,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,TechMD,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Intellias,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Scarlett Group,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,Accent,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,IronCloud Technologies,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,ARCEM Solutions,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,New Era Technology,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,Cortelco,1,56,0.018,1,0,1,0,0,0
+managed-it-service-providers,EIRE Systems,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,SageNet,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,Digacore,1,56,0.018,1,0,1,0,0,0
+managed-it-service-providers,TCS,1,56,0.018,1,0,1,0,0,0
+managed-it-service-providers,Executech,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,MainSpring,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,RTCS,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,Eastern Data,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,EE-N Computers,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,Cantey Tech Consulting,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,Rethinking Consulting Services,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,ScienceSoft,1,56,0.018,1,0,1,0,0,0
+managed-it-service-providers,Ero Health,1,56,0.018,1,0,1,0,0,0
+managed-it-service-providers,Medicus IT,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Abacus,1,56,0.018,1,0,0,0,1,0
+managed-it-service-providers,Path Forward IT,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,Healthcare IT Leaders,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,Symphony,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,PlutoSec,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,Advantage Technology,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,KPMG,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,Preactive IT Solutions,1,56,0.018,1,0,1,0,0,0
+managed-it-service-providers,Marco Technologies,1,56,0.018,1,0,1,0,0,0
+managed-it-service-providers,ProActive Logic,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,ScaleRight MSP,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,ComplianceFirst IT,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Reliant Support Group,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Apex Industrial Tech,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Zazz,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,IBM Services,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Microsoft Azure,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,AWS,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Google Cloud,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Dell Technologies,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,HPE GreenLake,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Cisco Systems,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Fujitsu,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Rockwell Automation,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Centre Technologies,1,56,0.018,1,0,0,0,1,0
+managed-it-service-providers,ERGOS Technology Partners,1,56,0.018,1,0,0,0,1,0
+managed-it-service-providers,Meridian IT,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,360 Smart Networks,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,Presidio,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,Avanade,1,56,0.018,1,0,1,0,0,0
+managed-it-service-providers,DXC,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,HCL,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Atos,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Heartland Business Systems,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,IT Solutions Consulting,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Netrio,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Summit,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Genieall,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,CyberDuo,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Parachute Technology,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Advanced Networks,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Zayo Group,1,56,0.018,1,0,0,0,1,0
+managed-it-service-providers,ePlus,1,56,0.018,1,0,0,0,1,0
+managed-it-service-providers,Expedient,1,56,0.018,1,0,0,0,1,0
+managed-it-service-providers,IBM Global Services,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,BetterWorld Technology,1,56,0.018,1,0,1,0,0,0
+managed-it-service-providers,Entech,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,Omega Systems,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,EMPIST,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,CTEKS,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,SafePoint IT,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,Foris,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,MSP4,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,Mission Cloud Services,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,Caylent,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,Deloitte,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,InterVision Systems,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,Consilien,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,Infrassist Technologies,1,56,0.018,1,1,0,0,0,0
+managed-it-service-providers,Navisite,1,56,0.018,1,0,1,0,0,0
+managed-it-service-providers,Reality Tech,1,56,0.018,1,0,1,0,0,0
+managed-it-service-providers,Adastra Corporation,1,56,0.018,1,0,1,0,0,0
+managed-it-service-providers,2nd Watch,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Softchoice,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,HCLTech,1,56,0.018,1,0,0,1,0,0
+managed-it-service-providers,Beyond Key,1,56,0.018,1,0,0,0,1,0
+managed-it-service-providers,Logicworks,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,AllCloud,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,Cloudnexa,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,Buchanan Technologies,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,Emergent Software,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,Aunalytics,1,56,0.018,1,0,0,0,0,1
+managed-it-service-providers,Global Leaders,1,56,0.018,1,0,0,0,0,1
+3pl-ecommerce-fulfillment,ShipBob,52,58,0.897,5,11,12,7,11,11
+3pl-ecommerce-fulfillment,ShipMonk,42,58,0.724,5,11,8,6,8,9
+3pl-ecommerce-fulfillment,Red Stag Fulfillment,34,58,0.586,5,8,9,6,7,4
+3pl-ecommerce-fulfillment,Amazon (FBA and Multi-Channel Fulfillment),14,58,0.241,5,3,4,1,3,3
+3pl-ecommerce-fulfillment,SHIPHYPE,13,58,0.224,3,0,0,6,3,4
+3pl-ecommerce-fulfillment,Stord,11,58,0.190,4,4,2,0,2,3
+3pl-ecommerce-fulfillment,Shipfusion,10,58,0.172,3,5,2,0,0,3
+3pl-ecommerce-fulfillment,Flexport,8,58,0.138,5,2,2,2,1,1
+3pl-ecommerce-fulfillment,eFulfillment Service,8,58,0.138,5,2,3,1,1,1
+3pl-ecommerce-fulfillment,DHL Supply Chain,7,58,0.121,4,2,0,1,2,2
+3pl-ecommerce-fulfillment,Ryder,6,58,0.103,3,2,2,0,2,0
+3pl-ecommerce-fulfillment,ShipCalm,6,58,0.103,2,0,4,2,0,0
+3pl-ecommerce-fulfillment,Rush Order,6,58,0.103,5,1,1,1,2,1
+3pl-ecommerce-fulfillment,AMZ Prep,5,58,0.086,3,0,1,3,1,0
+3pl-ecommerce-fulfillment,GXO Logistics,5,58,0.086,4,2,1,0,1,1
+3pl-ecommerce-fulfillment,MyFBAPrep,5,58,0.086,5,1,1,1,1,1
+3pl-ecommerce-fulfillment,Smart Warehousing,4,58,0.069,2,3,1,0,0,0
+3pl-ecommerce-fulfillment,Buske Logistics,4,58,0.069,3,1,0,1,0,2
+3pl-ecommerce-fulfillment,Atomix Logistics,3,58,0.052,3,1,0,1,0,1
+3pl-ecommerce-fulfillment,Flowspace,3,58,0.052,1,3,0,0,0,0
+3pl-ecommerce-fulfillment,Saltbox,3,58,0.052,2,0,2,0,0,1
+3pl-ecommerce-fulfillment,ShipHero,3,58,0.052,3,0,1,1,1,0
+3pl-ecommerce-fulfillment,Barrett Distribution Centers,3,58,0.052,3,0,1,0,1,1
+3pl-ecommerce-fulfillment,DCL Logistics,3,58,0.052,3,1,0,1,0,1
+3pl-ecommerce-fulfillment,Bergen Logistics,3,58,0.052,3,1,1,0,0,1
+3pl-ecommerce-fulfillment,GoBolt,2,58,0.034,2,0,1,1,0,0
+3pl-ecommerce-fulfillment,Deliverr,2,58,0.034,2,0,1,0,0,1
+3pl-ecommerce-fulfillment,ShipNetwork,2,58,0.034,2,0,0,0,1,1
+3pl-ecommerce-fulfillment,Fulfillment by Amazon,2,58,0.034,2,0,0,0,1,1
+3pl-ecommerce-fulfillment,Whiplash,2,58,0.034,2,1,0,0,1,0
+3pl-ecommerce-fulfillment,Fulfillrite,2,58,0.034,1,0,0,2,0,0
+3pl-ecommerce-fulfillment,Simpl Fulfillment,2,58,0.034,2,1,0,1,0,0
+3pl-ecommerce-fulfillment,Jay Group,2,58,0.034,2,1,0,1,0,0
+3pl-ecommerce-fulfillment,FBA Prep Logistics,2,58,0.034,2,0,0,1,0,1
+3pl-ecommerce-fulfillment,Boxzooka,2,58,0.034,2,1,0,0,0,1
+3pl-ecommerce-fulfillment,LVK Logistics,1,58,0.017,1,0,1,0,0,0
+3pl-ecommerce-fulfillment,Selery Fulfillment,1,58,0.017,1,0,1,0,0,0
+3pl-ecommerce-fulfillment,Rakuten Super Logistics,1,58,0.017,1,1,0,0,0,0
+3pl-ecommerce-fulfillment,UPS Supply Chain Solutions,1,58,0.017,1,1,0,0,0,0
+3pl-ecommerce-fulfillment,C.H. Robinson,1,58,0.017,1,1,0,0,0,0
+3pl-ecommerce-fulfillment,Armstrong & Associates,1,58,0.017,1,1,0,0,0,0
+3pl-ecommerce-fulfillment,NTG,1,58,0.017,1,0,0,1,0,0
+3pl-ecommerce-fulfillment,Redhawk Logistics,1,58,0.017,1,0,0,1,0,0
+3pl-ecommerce-fulfillment,Floship,1,58,0.017,1,0,0,1,0,0
+3pl-ecommerce-fulfillment,Flexe,1,58,0.017,1,0,1,0,0,0
+3pl-ecommerce-fulfillment,Simple Global,1,58,0.017,1,0,1,0,0,0
+3pl-ecommerce-fulfillment,Cold Chain 3PL,1,58,0.017,1,0,0,0,0,1
+3pl-ecommerce-fulfillment,Multi-Channel Fulfillment,1,58,0.017,1,0,1,0,0,0
+3pl-ecommerce-fulfillment,Shopify Fulfillment Network,1,58,0.017,1,0,0,0,1,0
+3pl-ecommerce-fulfillment,InSync Fulfillment,1,58,0.017,1,1,0,0,0,0
+3pl-ecommerce-fulfillment,ITS Logistics,1,58,0.017,1,1,0,0,0,0
+3pl-ecommerce-fulfillment,ODW Logistics,1,58,0.017,1,1,0,0,0,0
+3pl-ecommerce-fulfillment,TAGG Logistics,1,58,0.017,1,1,0,0,0,0
+3pl-ecommerce-fulfillment,GEODIS,1,58,0.017,1,0,0,0,0,1
+3pl-ecommerce-fulfillment,UPS 2nd Day Air®,1,58,0.017,1,0,0,0,0,1
+3pl-ecommerce-fulfillment,FedEx 2Day®,1,58,0.017,1,0,0,0,0,1
+3pl-ecommerce-fulfillment,USPS Priority Mail,1,58,0.017,1,0,0,0,0,1
+3pl-ecommerce-fulfillment,Porter,1,58,0.017,1,0,0,1,0,0
+3pl-ecommerce-fulfillment,R&S,1,58,0.017,1,0,0,1,0,0
+3pl-ecommerce-fulfillment,Handled,1,58,0.017,1,1,0,0,0,0
+3pl-ecommerce-fulfillment,ARDI Express,1,58,0.017,1,1,0,0,0,0
+3pl-ecommerce-fulfillment,Medallion Fulfillment & Logistics,1,58,0.017,1,1,0,0,0,0
+3pl-ecommerce-fulfillment,QuickBox Fulfillment,1,58,0.017,1,0,0,1,0,0
+3pl-ecommerce-fulfillment,LOKI 3PL,1,58,0.017,1,0,0,0,0,1
+3pl-ecommerce-fulfillment,Prep Fox,1,58,0.017,1,0,0,1,0,0
+3pl-ecommerce-fulfillment,Shipwire,1,58,0.017,1,0,0,0,1,0
+3pl-ecommerce-fulfillment,Kase,1,58,0.017,1,0,0,0,0,1
+3pl-ecommerce-fulfillment,Cart.com,1,58,0.017,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Xometry,32,54,0.593,5,6,10,2,8,6
+cnc-machining-contract-manufacturers,Protolabs,31,54,0.574,5,7,8,3,8,5
+cnc-machining-contract-manufacturers,Fictiv,27,54,0.500,4,4,8,0,9,6
+cnc-machining-contract-manufacturers,Owens Industries,11,54,0.204,5,2,4,1,2,2
+cnc-machining-contract-manufacturers,eMachineShop,7,54,0.130,3,2,3,0,0,2
+cnc-machining-contract-manufacturers,RapidDirect,6,54,0.111,4,2,1,1,0,2
+cnc-machining-contract-manufacturers,United CNC Machining,5,54,0.093,3,0,0,1,3,1
+cnc-machining-contract-manufacturers,Fabcon,5,54,0.093,3,0,1,3,0,1
+cnc-machining-contract-manufacturers,Hubs (Protolabs Network),5,54,0.093,4,1,2,0,1,1
+cnc-machining-contract-manufacturers,Fathom Digital Manufacturing,4,54,0.074,3,1,2,0,0,1
+cnc-machining-contract-manufacturers,Integer Holdings,4,54,0.074,4,1,0,1,1,1
+cnc-machining-contract-manufacturers,Jabil,4,54,0.074,4,1,0,1,1,1
+cnc-machining-contract-manufacturers,Flex,4,54,0.074,4,1,1,1,1,0
+cnc-machining-contract-manufacturers,Cox Manufacturing,3,54,0.056,3,1,0,0,1,1
+cnc-machining-contract-manufacturers,MacroFab,3,54,0.056,3,1,1,0,1,0
+cnc-machining-contract-manufacturers,JLCPCB,3,54,0.056,2,0,2,0,0,1
+cnc-machining-contract-manufacturers,PCBWay,3,54,0.056,2,0,1,0,0,2
+cnc-machining-contract-manufacturers,RivCut,3,54,0.056,2,2,1,0,0,0
+cnc-machining-contract-manufacturers,Rapid Axis,3,54,0.056,2,1,2,0,0,0
+cnc-machining-contract-manufacturers,SendCutSend,3,54,0.056,2,0,0,1,0,2
+cnc-machining-contract-manufacturers,Cadence,3,54,0.056,3,1,1,1,0,0
+cnc-machining-contract-manufacturers,Phillips-Medisize,3,54,0.056,3,1,1,0,0,1
+cnc-machining-contract-manufacturers,Gerresheimer,3,54,0.056,3,1,0,1,0,1
+cnc-machining-contract-manufacturers,Cadrex Manufacturing Solutions,3,54,0.056,2,0,0,0,2,1
+cnc-machining-contract-manufacturers,Miro Manufacturing,3,54,0.056,3,0,1,0,1,1
+cnc-machining-contract-manufacturers,Benchmark Electronics,2,54,0.037,2,1,0,1,0,0
+cnc-machining-contract-manufacturers,Major Tool & Machine,2,54,0.037,2,1,0,0,0,1
+cnc-machining-contract-manufacturers,Acutec Precision Aerospace,2,54,0.037,2,1,0,0,0,1
+cnc-machining-contract-manufacturers,United Tool,2,54,0.037,2,0,1,1,0,0
+cnc-machining-contract-manufacturers,PartsBadger,2,54,0.037,2,0,0,1,0,1
+cnc-machining-contract-manufacturers,TE Connectivity,2,54,0.037,2,1,0,1,0,0
+cnc-machining-contract-manufacturers,Nordson Medical,2,54,0.037,2,1,1,0,0,0
+cnc-machining-contract-manufacturers,Celestica,2,54,0.037,2,1,0,1,0,0
+cnc-machining-contract-manufacturers,Tecomet,2,54,0.037,2,0,1,0,1,0
+cnc-machining-contract-manufacturers,SeaskyMedical,2,54,0.037,2,0,1,1,0,0
+cnc-machining-contract-manufacturers,Tegra Medical,2,54,0.037,2,0,0,1,0,1
+cnc-machining-contract-manufacturers,West Pharmaceutical Services,2,54,0.037,2,0,0,1,0,1
+cnc-machining-contract-manufacturers,Plexus,2,54,0.037,2,0,0,0,1,1
+cnc-machining-contract-manufacturers,MFG.com,2,54,0.037,2,0,1,1,0,0
+cnc-machining-contract-manufacturers,Seaberg Industries,2,54,0.037,2,0,1,1,0,0
+cnc-machining-contract-manufacturers,Quickparts,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Plethora,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,ARCH Cutting Tools,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Advance CNC Machining,1,54,0.019,1,0,0,1,0,0
+cnc-machining-contract-manufacturers,Winslow Automatics,1,54,0.019,1,0,0,0,1,0
+cnc-machining-contract-manufacturers,Screaming Circuits,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,CircuitHub,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Sierra Circuits,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Pro-Active Engineering,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,KokoQuest,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,SVTronics,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Green Circuits,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Creation Technologies,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,SigmaTron International,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Seeed Studio,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,First Part,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Star Rapid,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Advanced Circuits,1,54,0.019,1,0,0,0,1,0
+cnc-machining-contract-manufacturers,Telan,1,54,0.019,1,0,0,0,1,0
+cnc-machining-contract-manufacturers,Instrumental,1,54,0.019,1,0,0,0,1,0
+cnc-machining-contract-manufacturers,Sparqtron,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,Suntronic Inc.,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,Innovent Technologies,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,Imagineering Inc.,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,Primus Aerospace,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Intrex Aerospace,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,KLH Industries,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Trace-A-Matic,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Ram Aerospace,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Reliance Aerotech,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,C&H Machine,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,PartMFG,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Rapid Precision Manufacturing,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,L&T Precision Corporation,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Pioneer Aerospace Manufacturing,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Aero Industries,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Camcraft,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Sonic Aerospace,1,54,0.019,1,0,0,1,0,0
+cnc-machining-contract-manufacturers,Align Precision,1,54,0.019,1,0,0,0,1,0
+cnc-machining-contract-manufacturers,Aerotech Machining,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,Ardel Engineering,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,Turbocam International,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,Rapid-MFG CNC Machining,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,American Micro,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Telanex Precision,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,3 Axis Prototype Machining,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Little Enterprises,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Master Prototype Machining,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Pro-Type Industries,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,TriCNC,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,C&R Manufacturing,1,54,0.019,1,0,0,1,0,0
+cnc-machining-contract-manufacturers,Fast Radius,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,ARRK North America,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,MakerVerse,1,54,0.019,1,0,0,0,1,0
+cnc-machining-contract-manufacturers,Viant Medical,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Cirtec Medical,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Nortech Systems,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Medical Murray,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Kimball Electronics,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Arterex,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Resonetics,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Freudenberg Medical,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Hi-Rel Plastics,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Axenics,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Acro Industries,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Kurt Manufacturing,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Sanmina,1,54,0.019,1,0,0,1,0,0
+cnc-machining-contract-manufacturers,Nolato,1,54,0.019,1,0,0,1,0,0
+cnc-machining-contract-manufacturers,Advantech Plastics,1,54,0.019,1,0,0,1,0,0
+cnc-machining-contract-manufacturers,Recipharm,1,54,0.019,1,0,0,1,0,0
+cnc-machining-contract-manufacturers,Heraeus,1,54,0.019,1,0,0,0,1,0
+cnc-machining-contract-manufacturers,B&R Productions,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,MSI Mold,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Focused on Machining,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Carpatians Manufacturing,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Hirsh Precision Products,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Criterion Precision Machining,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Amtec Solutions Group,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Precision Profiles,1,54,0.019,1,0,0,1,0,0
+cnc-machining-contract-manufacturers,Techmetals,1,54,0.019,1,0,0,1,0,0
+cnc-machining-contract-manufacturers,Associated Fastening Products,1,54,0.019,1,0,0,1,0,0
+cnc-machining-contract-manufacturers,Cenflex,1,54,0.019,1,0,0,1,0,0
+cnc-machining-contract-manufacturers,Eagle Stainless,1,54,0.019,1,0,0,1,0,0
+cnc-machining-contract-manufacturers,RJ Enterprises,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Precision Resources,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,PL Machine,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,S&H Machine,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Machine Precision Components,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Alpha Machinery & Technology,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Astro Machine Works,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Vescio Manufacturing,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Okuma,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,Mori Seiki,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,Toyoda,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,Haas,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,Hitachi Seiki,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,FabFlow.app,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Pioneer ServiceSourcing,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Haizol,1,54,0.019,1,0,0,1,0,0
+cnc-machining-contract-manufacturers,Alibaba,1,54,0.019,1,0,0,1,0,0
+cnc-machining-contract-manufacturers,Uptive,1,54,0.019,1,0,0,0,1,0
+cnc-machining-contract-manufacturers,Hadrian,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,IMH Products,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Norlen,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Weller Metalworks,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Styberg Engineering,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Stone City Products,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,ELO Engineering,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Hub Manufacturing,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,General Stamping & Metalworks,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Standard Iron,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,DeWys Metal Solutions,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,IMS Metalworks,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,LMC Industries,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Innova Industries,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Armor Contract Manufacturing,1,54,0.019,1,0,0,1,0,0
+cnc-machining-contract-manufacturers,Rose Metal Industries,1,54,0.019,1,0,0,1,0,0
+cnc-machining-contract-manufacturers,Ironform,1,54,0.019,1,0,0,0,1,0
+cnc-machining-contract-manufacturers,Accurate Perforating,1,54,0.019,1,0,0,0,1,0
+cnc-machining-contract-manufacturers,WM Dudek Manufacturing Company,1,54,0.019,1,0,0,0,1,0
+cnc-machining-contract-manufacturers,Mayville Engineering Company,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,O'Neal Manufacturing Services,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,BTD Manufacturing,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,Midwest Metal Products,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,Dalsin Industries,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,Larsen Manufacturing,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,EZG Manufacturing,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,WayKen,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,JLC CNC,1,54,0.019,1,0,0,0,0,1
+cnc-machining-contract-manufacturers,REDCO Machine,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Fairchild Precision Parts,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Forrest Machine Products,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Setco,1,54,0.019,1,1,0,0,0,0
+cnc-machining-contract-manufacturers,Precision Plus,1,54,0.019,1,0,1,0,0,0
+cnc-machining-contract-manufacturers,Arch Precision Components,1,54,0.019,1,0,1,0,0,0
+fractional-cfo-outsourced-accounting,Kruze Consulting,34,59,0.576,5,7,10,5,8,4
+fractional-cfo-outsourced-accounting,Pilot,29,59,0.492,5,9,8,5,5,2
+fractional-cfo-outsourced-accounting,Burkland,22,59,0.373,4,6,5,0,4,7
+fractional-cfo-outsourced-accounting,inDinero,20,59,0.339,5,7,4,6,2,1
+fractional-cfo-outsourced-accounting,Graphite Financial,16,59,0.271,5,6,3,1,4,2
+fractional-cfo-outsourced-accounting,Bookkeeper360,11,59,0.186,5,1,2,2,4,2
+fractional-cfo-outsourced-accounting,FocusCFO,9,59,0.153,5,1,3,1,3,1
+fractional-cfo-outsourced-accounting,Paro,8,59,0.136,4,2,3,1,0,2
+fractional-cfo-outsourced-accounting,G-Squared Partners,7,59,0.119,4,1,4,1,1,0
+fractional-cfo-outsourced-accounting,Fondo,7,59,0.119,5,2,1,1,1,2
+fractional-cfo-outsourced-accounting,Preferred CFO,7,59,0.119,5,1,2,2,1,1
+fractional-cfo-outsourced-accounting,Zeni,6,59,0.102,4,1,3,0,1,1
+fractional-cfo-outsourced-accounting,Anomaly CPA,6,59,0.102,4,1,2,1,2,0
+fractional-cfo-outsourced-accounting,AccountingDepartment.com,6,59,0.102,3,4,0,1,0,1
+fractional-cfo-outsourced-accounting,NOW CFO,6,59,0.102,3,1,0,0,2,3
+fractional-cfo-outsourced-accounting,CFO Advisors,5,59,0.085,4,1,2,1,0,1
+fractional-cfo-outsourced-accounting,Bench,5,59,0.085,3,0,1,2,2,0
+fractional-cfo-outsourced-accounting,Acuity,5,59,0.085,5,1,1,1,1,1
+fractional-cfo-outsourced-accounting,airCFO,4,59,0.068,3,0,1,0,1,2
+fractional-cfo-outsourced-accounting,Propeller Industries,4,59,0.068,3,0,1,0,1,2
+fractional-cfo-outsourced-accounting,Fully Accountable,4,59,0.068,3,0,2,1,0,1
+fractional-cfo-outsourced-accounting,Go Fractional,4,59,0.068,2,0,0,0,2,2
+fractional-cfo-outsourced-accounting,CFO Hub,4,59,0.068,3,0,1,2,0,1
+fractional-cfo-outsourced-accounting,LedgerGurus,4,59,0.068,4,1,1,0,1,1
+fractional-cfo-outsourced-accounting,vcfo,3,59,0.051,2,0,2,0,0,1
+fractional-cfo-outsourced-accounting,Deloitte,3,59,0.051,2,0,0,2,1,0
+fractional-cfo-outsourced-accounting,PwC,3,59,0.051,1,0,0,3,0,0
+fractional-cfo-outsourced-accounting,FLG Partners,3,59,0.051,2,2,1,0,0,0
+fractional-cfo-outsourced-accounting,Consero Global,3,59,0.051,1,0,3,0,0,0
+fractional-cfo-outsourced-accounting,Eightx,3,59,0.051,2,2,0,0,1,0
+fractional-cfo-outsourced-accounting,Haven,3,59,0.051,3,1,1,0,1,0
+fractional-cfo-outsourced-accounting,Finaloop,3,59,0.051,3,1,0,0,1,1
+fractional-cfo-outsourced-accounting,Escalon Services,2,59,0.034,2,0,1,1,0,0
+fractional-cfo-outsourced-accounting,Maxim Liberty,2,59,0.034,1,0,0,2,0,0
+fractional-cfo-outsourced-accounting,KMK Ventures,2,59,0.034,2,0,0,1,0,1
+fractional-cfo-outsourced-accounting,CFO Particeps,2,59,0.034,1,0,0,2,0,0
+fractional-cfo-outsourced-accounting,Armanino,2,59,0.034,2,1,1,0,0,0
+fractional-cfo-outsourced-accounting,Cathcap,2,59,0.034,1,0,2,0,0,0
+fractional-cfo-outsourced-accounting,1-800Accountant,2,59,0.034,2,0,1,0,0,1
+fractional-cfo-outsourced-accounting,CoCountant,2,59,0.034,2,0,0,1,0,1
+fractional-cfo-outsourced-accounting,TechCXO,2,59,0.034,2,1,1,0,0,0
+fractional-cfo-outsourced-accounting,B2B CFO,2,59,0.034,2,0,1,0,0,1
+fractional-cfo-outsourced-accounting,BDO,2,59,0.034,2,0,0,1,1,0
+fractional-cfo-outsourced-accounting,RSM,2,59,0.034,2,0,0,1,1,0
+fractional-cfo-outsourced-accounting,Baker Tilly,2,59,0.034,2,0,1,0,0,1
+fractional-cfo-outsourced-accounting,Decimal,2,59,0.034,2,0,0,1,1,0
+fractional-cfo-outsourced-accounting,Strategic Scale Advisory,1,59,0.017,1,0,1,0,0,0
+fractional-cfo-outsourced-accounting,Catalant,1,59,0.017,1,0,1,0,0,0
+fractional-cfo-outsourced-accounting,Hire Overseas,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Early Growth Financial Services,1,59,0.017,1,0,0,0,1,0
+fractional-cfo-outsourced-accounting,Aone Outsourcing,1,59,0.017,1,1,0,0,0,0
+fractional-cfo-outsourced-accounting,BELAY,1,59,0.017,1,1,0,0,0,0
+fractional-cfo-outsourced-accounting,Fintech Services,1,59,0.017,1,0,1,0,0,0
+fractional-cfo-outsourced-accounting,Auxis,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Graphic Financial,1,59,0.017,1,0,1,0,0,0
+fractional-cfo-outsourced-accounting,EisnerAmper,1,59,0.017,1,1,0,0,0,0
+fractional-cfo-outsourced-accounting,Laléa & Black,1,59,0.017,1,1,0,0,0,0
+fractional-cfo-outsourced-accounting,Ignite Spot,1,59,0.017,1,0,1,0,0,0
+fractional-cfo-outsourced-accounting,Exact,1,59,0.017,1,0,1,0,0,0
+fractional-cfo-outsourced-accounting,Striv CPAs,1,59,0.017,1,0,1,0,0,0
+fractional-cfo-outsourced-accounting,RSM US,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Parametric,1,59,0.017,1,0,0,0,1,0
+fractional-cfo-outsourced-accounting,Reconciled,1,59,0.017,1,0,0,0,0,1
+fractional-cfo-outsourced-accounting,Helm Advisory,1,59,0.017,1,1,0,0,0,0
+fractional-cfo-outsourced-accounting,CFOshare,1,59,0.017,1,1,0,0,0,0
+fractional-cfo-outsourced-accounting,expandCFO,1,59,0.017,1,1,0,0,0,0
+fractional-cfo-outsourced-accounting,Wisemonk,1,59,0.017,1,1,0,0,0,0
+fractional-cfo-outsourced-accounting,Driven CFO,1,59,0.017,1,0,1,0,0,0
+fractional-cfo-outsourced-accounting,Prepared CFO,1,59,0.017,1,0,1,0,0,0
+fractional-cfo-outsourced-accounting,Burkhart & Associates,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,MyVirtualTalent,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Gradient,1,59,0.017,1,1,0,0,0,0
+fractional-cfo-outsourced-accounting,Arvo Tech,1,59,0.017,1,0,1,0,0,0
+fractional-cfo-outsourced-accounting,Withum,1,59,0.017,1,0,0,0,0,1
+fractional-cfo-outsourced-accounting,Business Talent Group,1,59,0.017,1,0,1,0,0,0
+fractional-cfo-outsourced-accounting,Ravix Group,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Appletree Business Services,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Astero Group,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,"solve for, llc",1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Porter,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,The 10X Accountant®,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Finvisor,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Lucrum Consulting,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,CFO Selections,1,59,0.017,1,0,0,0,0,1
+fractional-cfo-outsourced-accounting,Bookskeep,1,59,0.017,1,0,1,0,0,0
+fractional-cfo-outsourced-accounting,KPMG,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,EY,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Grant Thornton,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Basis 365 Accounting,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,A2Z Accounting,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Centriq,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Accutax,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Hiline,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Connext,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Booth,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Acgile,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,EcomBalance,1,59,0.017,1,0,0,0,0,1
+fractional-cfo-outsourced-accounting,Percipio Business Advisors,1,59,0.017,1,1,0,0,0,0
+fractional-cfo-outsourced-accounting,Pelagic Partners,1,59,0.017,1,1,0,0,0,0
+fractional-cfo-outsourced-accounting,Vessel Advisors,1,59,0.017,1,1,0,0,0,0
+fractional-cfo-outsourced-accounting,Traverse,1,59,0.017,1,1,0,0,0,0
+fractional-cfo-outsourced-accounting,TGG Accounting,1,59,0.017,1,1,0,0,0,0
+fractional-cfo-outsourced-accounting,Driven Insights,1,59,0.017,1,0,1,0,0,0
+fractional-cfo-outsourced-accounting,Cascade,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Sharesight,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Ignition Consultants,1,59,0.017,1,0,0,0,1,0
+fractional-cfo-outsourced-accounting,Saturn BPO,1,59,0.017,1,1,0,0,0,0
+fractional-cfo-outsourced-accounting,Maverick Advisors,1,59,0.017,1,1,0,0,0,0
+fractional-cfo-outsourced-accounting,Finbryn,1,59,0.017,1,1,0,0,0,0
+fractional-cfo-outsourced-accounting,GrowthForce,1,59,0.017,1,0,1,0,0,0
+fractional-cfo-outsourced-accounting,TOA Global,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Genpact,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,Supporting Strategies,1,59,0.017,1,0,0,1,0,0
+fractional-cfo-outsourced-accounting,CLA,1,59,0.017,1,0,0,0,1,0
+quality-of-earnings-providers,BDO USA,34,60,0.567,5,9,10,3,6,6
+quality-of-earnings-providers,RSM US,32,60,0.533,5,8,10,3,6,5
+quality-of-earnings-providers,Grant Thornton,26,60,0.433,5,9,7,2,4,4
+quality-of-earnings-providers,Alvarez & Marsal,22,60,0.367,5,4,8,3,3,4
+quality-of-earnings-providers,Deloitte,22,60,0.367,5,5,5,2,5,5
+quality-of-earnings-providers,CBIZ,21,60,0.350,5,1,7,2,6,5
+quality-of-earnings-providers,EY,21,60,0.350,5,5,5,2,4,5
+quality-of-earnings-providers,PwC,21,60,0.350,5,5,5,2,5,4
+quality-of-earnings-providers,KPMG,21,60,0.350,5,5,5,2,5,4
+quality-of-earnings-providers,EisnerAmper,18,60,0.300,4,4,6,0,3,5
+quality-of-earnings-providers,Plante Moran,18,60,0.300,5,4,4,1,6,3
+quality-of-earnings-providers,Forvis Mazars,17,60,0.283,4,5,4,0,5,3
+quality-of-earnings-providers,Riveron,14,60,0.233,5,5,4,1,3,1
+quality-of-earnings-providers,Bedrock QoE,14,60,0.233,5,1,2,4,3,4
+quality-of-earnings-providers,Marcum,13,60,0.217,4,2,3,0,5,3
+quality-of-earnings-providers,Baker Tilly,12,60,0.200,5,1,7,2,1,1
+quality-of-earnings-providers,CohnReznick,12,60,0.200,4,5,4,0,2,1
+quality-of-earnings-providers,Eide Bailly,10,60,0.167,5,2,3,1,2,2
+quality-of-earnings-providers,Cherry Bekaert,10,60,0.167,4,1,2,0,5,2
+quality-of-earnings-providers,DueDilio,8,60,0.133,4,0,3,3,1,1
+quality-of-earnings-providers,Kreischer Miller,8,60,0.133,3,0,1,0,3,4
+quality-of-earnings-providers,Crowe,8,60,0.133,4,0,4,1,2,1
+quality-of-earnings-providers,Bain & Company,8,60,0.133,5,1,1,3,1,2
+quality-of-earnings-providers,Withum,7,60,0.117,4,2,1,0,1,3
+quality-of-earnings-providers,Stout,7,60,0.117,5,3,1,1,1,1
+quality-of-earnings-providers,Embarc Advisors,6,60,0.100,3,0,2,3,1,0
+quality-of-earnings-providers,Citrin Cooperman,6,60,0.100,3,2,1,0,3,0
+quality-of-earnings-providers,CFGI,6,60,0.100,4,1,1,0,1,3
+quality-of-earnings-providers,Boston Consulting Group,6,60,0.100,5,1,1,1,1,2
+quality-of-earnings-providers,Kroll,5,60,0.083,3,1,2,0,0,2
+quality-of-earnings-providers,OGScapital,5,60,0.083,2,0,2,3,0,0
+quality-of-earnings-providers,Houlihan Lokey,5,60,0.083,4,2,1,1,1,0
+quality-of-earnings-providers,L.E.K. Consulting,5,60,0.083,4,1,0,1,1,2
+quality-of-earnings-providers,BPM,5,60,0.083,3,0,1,3,1,0
+quality-of-earnings-providers,Eton Venture Services,4,60,0.067,2,0,3,1,0,0
+quality-of-earnings-providers,Aprio,4,60,0.067,2,0,3,0,0,1
+quality-of-earnings-providers,Centurica,4,60,0.067,2,0,3,0,0,1
+quality-of-earnings-providers,Mazars,4,60,0.067,3,0,1,1,2,0
+quality-of-earnings-providers,Guardian Due Diligence,4,60,0.067,1,0,4,0,0,0
+quality-of-earnings-providers,Rapid Diligence,4,60,0.067,2,0,2,0,0,2
+quality-of-earnings-providers,Elliott Davis,4,60,0.067,1,0,4,0,0,0
+quality-of-earnings-providers,WebAcquisition,4,60,0.067,3,0,2,0,1,1
+quality-of-earnings-providers,McKinsey & Company,4,60,0.067,4,1,1,1,0,1
+quality-of-earnings-providers,LCG Advisors,3,60,0.050,2,0,1,0,0,2
+quality-of-earnings-providers,Tonnesen Accounting Services,3,60,0.050,3,1,1,0,1,0
+quality-of-earnings-providers,Limestone Strategic Partners,3,60,0.050,1,3,0,0,0,0
+quality-of-earnings-providers,Frazier & Deeter,3,60,0.050,3,0,1,0,1,1
+quality-of-earnings-providers,Cooper CPA Group,3,60,0.050,3,0,1,0,1,1
+quality-of-earnings-providers,Ashford Sky,3,60,0.050,2,0,1,0,0,2
+quality-of-earnings-providers,Lincoln International,3,60,0.050,3,1,0,1,1,0
+quality-of-earnings-providers,EY-Parthenon,3,60,0.050,3,1,0,1,1,0
+quality-of-earnings-providers,HealthValue Group,3,60,0.050,3,1,0,0,1,1
+quality-of-earnings-providers,VMG Health,3,60,0.050,3,1,1,0,0,1
+quality-of-earnings-providers,JTaylor,3,60,0.050,3,0,1,1,0,1
+quality-of-earnings-providers,CT Acquisitions,2,60,0.033,1,2,0,0,0,0
+quality-of-earnings-providers,Clark Schaefer Hackett,2,60,0.033,1,0,0,0,0,2
+quality-of-earnings-providers,Pease Bell,2,60,0.033,2,1,1,0,0,0
+quality-of-earnings-providers,CapForge,2,60,0.033,1,0,2,0,0,0
+quality-of-earnings-providers,Bedrock Quality of Earnings,2,60,0.033,1,2,0,0,0,0
+quality-of-earnings-providers,Weaver,2,60,0.033,2,0,1,1,0,0
+quality-of-earnings-providers,PKF O'Connor Davies,2,60,0.033,2,0,1,0,0,1
+quality-of-earnings-providers,Prosperity Partners,2,60,0.033,2,0,1,0,0,1
+quality-of-earnings-providers,Sofer Advisors,2,60,0.033,2,0,0,0,1,1
+quality-of-earnings-providers,Warren Averett,2,60,0.033,2,0,1,0,0,1
+quality-of-earnings-providers,Clearly Acquired,2,60,0.033,2,1,0,1,0,0
+quality-of-earnings-providers,Guardian Financial,2,60,0.033,1,0,2,0,0,0
+quality-of-earnings-providers,ClearView QoE,2,60,0.033,2,1,1,0,0,0
+quality-of-earnings-providers,Accordion,2,60,0.033,2,1,0,0,0,1
+quality-of-earnings-providers,Blue & Co.,2,60,0.033,2,1,1,0,0,0
+quality-of-earnings-providers,QoEPro,2,60,0.033,1,2,0,0,0,0
+quality-of-earnings-providers,CLA,2,60,0.033,2,0,1,0,1,0
+quality-of-earnings-providers,PB Mares,2,60,0.033,2,0,1,0,1,0
+quality-of-earnings-providers,CliftonLarsonAllen,2,60,0.033,2,0,0,0,1,1
+quality-of-earnings-providers,FTI Consulting,2,60,0.033,2,1,1,0,0,0
+quality-of-earnings-providers,Harris Williams,2,60,0.033,2,1,0,1,0,0
+quality-of-earnings-providers,AlixPartners,2,60,0.033,2,0,0,1,0,1
+quality-of-earnings-providers,Coker Group,2,60,0.033,2,1,0,0,1,0
+quality-of-earnings-providers,Ridgefield Partners,2,60,0.033,2,0,1,0,0,1
+quality-of-earnings-providers,Capstone Partners,1,60,0.017,1,0,0,0,0,1
+quality-of-earnings-providers,Avant Advisory Group,1,60,0.017,1,0,0,0,0,1
+quality-of-earnings-providers,Marshall & Stevens,1,60,0.017,1,0,0,0,0,1
+quality-of-earnings-providers,Anchorstar,1,60,0.017,1,0,1,0,0,0
+quality-of-earnings-providers,Maven Advisory,1,60,0.017,1,1,0,0,0,0
+quality-of-earnings-providers,Accuracy,1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,Roland Berger,1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,Intrinsic Firm,1,60,0.017,1,0,0,0,0,1
+quality-of-earnings-providers,Hansen Advisory Services,1,60,0.017,1,1,0,0,0,0
+quality-of-earnings-providers,Founder's Accounting,1,60,0.017,1,1,0,0,0,0
+quality-of-earnings-providers,Sikich,1,60,0.017,1,0,1,0,0,0
+quality-of-earnings-providers,Emerson Firm,1,60,0.017,1,0,1,0,0,0
+quality-of-earnings-providers,UHY LLP,1,60,0.017,1,0,1,0,0,0
+quality-of-earnings-providers,Schechter Docker,1,60,0.017,1,0,1,0,0,0
+quality-of-earnings-providers,Armanino,1,60,0.017,1,0,1,0,0,0
+quality-of-earnings-providers,Kruze Consulting,1,60,0.017,1,0,1,0,0,0
+quality-of-earnings-providers,Virtas Partners,1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,GreerWalker,1,60,0.017,1,0,0,0,1,0
+quality-of-earnings-providers,RKL,1,60,0.017,1,0,0,0,0,1
+quality-of-earnings-providers,Mowery & Schoenfeld,1,60,0.017,1,0,1,0,0,0
+quality-of-earnings-providers,JC Castle Accounting,1,60,0.017,1,1,0,0,0,0
+quality-of-earnings-providers,MW Advisory,1,60,0.017,1,1,0,0,0,0
+quality-of-earnings-providers,Granite Diligence,1,60,0.017,1,1,0,0,0,0
+quality-of-earnings-providers,Morgan & Westfield,1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,The Bonadio Group,1,60,0.017,1,1,0,0,0,0
+quality-of-earnings-providers,Anchor Advisory,1,60,0.017,1,0,1,0,0,0
+quality-of-earnings-providers,Raymond James TAS,1,60,0.017,1,0,1,0,0,0
+quality-of-earnings-providers,VRC,1,60,0.017,1,0,0,0,0,1
+quality-of-earnings-providers,BVA Group,1,60,0.017,1,1,0,0,0,0
+quality-of-earnings-providers,Chief,1,60,0.017,1,1,0,0,0,0
+quality-of-earnings-providers,QoE.com,1,60,0.017,1,0,1,0,0,0
+quality-of-earnings-providers,"Michael J. Kiene, CPA",1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,Clark Nuber,1,60,0.017,1,0,0,0,0,1
+quality-of-earnings-providers,Focus Lenders Services Group,1,60,0.017,1,0,0,0,0,1
+quality-of-earnings-providers,Akin Gump,1,60,0.017,1,0,1,0,0,0
+quality-of-earnings-providers,Clearview Group,1,60,0.017,1,0,1,0,0,0
+quality-of-earnings-providers,PJT Partners,1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,Probitas Partners,1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,Aksia,1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,William Blair,1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,Robert W. Baird,1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,Piper Sandler,1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,Brown Gibbons Linney,1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,OC&C Strategy Consultants,1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,West Monroe,1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,Simon-Kucher,1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,Arthur D. Little,1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,WilliamsMarston,1,60,0.017,1,0,0,0,0,1
+quality-of-earnings-providers,Credex Advisors,1,60,0.017,1,1,0,0,0,0
+quality-of-earnings-providers,QoE Prep,1,60,0.017,1,0,1,0,0,0
+quality-of-earnings-providers,Kaufman Rossin,1,60,0.017,1,0,1,0,0,0
+quality-of-earnings-providers,QoEAgent,1,60,0.017,1,0,0,0,0,1
+quality-of-earnings-providers,Protiviti,1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,MedBridge Capital,1,60,0.017,1,1,0,0,0,0
+quality-of-earnings-providers,HealthCare Appraisers,1,60,0.017,1,1,0,0,0,0
+quality-of-earnings-providers,CrossCountry Consulting,1,60,0.017,1,1,0,0,0,0
+quality-of-earnings-providers,Anchor Health Advisory,1,60,0.017,1,0,1,0,0,0
+quality-of-earnings-providers,HealthCap Partners,1,60,0.017,1,0,1,0,0,0
+quality-of-earnings-providers,HVG,1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,Acuvance Coker,1,60,0.017,1,0,0,1,0,0
+quality-of-earnings-providers,PYA,1,60,0.017,1,0,0,0,1,0
+quality-of-earnings-providers,Keiter,1,60,0.017,1,0,0,0,0,1
+quality-of-earnings-providers,Johnson Lambert,1,60,0.017,1,0,0,0,0,1
+medical-billing-revenue-cycle-management,athenahealth,33,58,0.569,5,8,11,6,6,2
+medical-billing-revenue-cycle-management,CareCloud,25,58,0.431,5,6,3,4,7,5
+medical-billing-revenue-cycle-management,R1 RCM,24,58,0.414,5,7,6,4,3,4
+medical-billing-revenue-cycle-management,AdvancedMD,23,58,0.397,5,7,7,4,2,3
+medical-billing-revenue-cycle-management,Tebra,18,58,0.310,5,5,6,2,4,1
+medical-billing-revenue-cycle-management,CureMD,18,58,0.310,5,1,3,5,6,3
+medical-billing-revenue-cycle-management,eClinicalWorks,13,58,0.224,5,1,4,4,2,2
+medical-billing-revenue-cycle-management,GeBBS Healthcare Solutions,12,58,0.207,5,6,3,1,1,1
+medical-billing-revenue-cycle-management,Coronis Health,12,58,0.207,4,4,3,2,0,3
+medical-billing-revenue-cycle-management,Medical Billers and Coders,11,58,0.190,4,4,0,1,3,3
+medical-billing-revenue-cycle-management,Optum,11,58,0.190,4,4,3,2,0,2
+medical-billing-revenue-cycle-management,Waystar,11,58,0.190,5,2,2,2,4,1
+medical-billing-revenue-cycle-management,NextGen Healthcare,10,58,0.172,4,0,3,1,4,2
+medical-billing-revenue-cycle-management,Ensemble Health Partners,10,58,0.172,5,3,3,1,2,1
+medical-billing-revenue-cycle-management,Transcure,9,58,0.155,5,1,2,2,1,3
+medical-billing-revenue-cycle-management,Medusind,7,58,0.121,5,3,1,1,1,1
+medical-billing-revenue-cycle-management,Conifer Health Solutions,7,58,0.121,3,3,1,3,0,0
+medical-billing-revenue-cycle-management,AnnexMed,6,58,0.103,4,1,1,3,0,1
+medical-billing-revenue-cycle-management,BellMedEx,5,58,0.086,3,0,1,2,0,2
+medical-billing-revenue-cycle-management,AGS Health,5,58,0.086,3,3,0,1,1,0
+medical-billing-revenue-cycle-management,Access Healthcare,5,58,0.086,3,2,0,2,1,0
+medical-billing-revenue-cycle-management,DrChrono,5,58,0.086,3,0,2,1,2,0
+medical-billing-revenue-cycle-management,Omega Healthcare,4,58,0.069,3,2,0,1,1,0
+medical-billing-revenue-cycle-management,Quest National Services,4,58,0.069,2,0,3,0,0,1
+medical-billing-revenue-cycle-management,MedSole RCM,4,58,0.069,4,1,1,0,1,1
+medical-billing-revenue-cycle-management,MediBillMD,3,58,0.052,2,0,2,1,0,0
+medical-billing-revenue-cycle-management,Greenway Health,3,58,0.052,1,0,0,3,0,0
+medical-billing-revenue-cycle-management,ModMed,3,58,0.052,1,0,3,0,0,0
+medical-billing-revenue-cycle-management,PracticeSuite,3,58,0.052,2,0,0,2,0,1
+medical-billing-revenue-cycle-management,OmniMD,3,58,0.052,2,0,2,1,0,0
+medical-billing-revenue-cycle-management,MedCare MSO,3,58,0.052,2,0,1,0,0,2
+medical-billing-revenue-cycle-management,The Medicators,3,58,0.052,3,0,1,1,0,1
+medical-billing-revenue-cycle-management,TriZetto Provider Solutions,3,58,0.052,2,0,0,0,1,2
+medical-billing-revenue-cycle-management,TheraThink,3,58,0.052,3,1,1,1,0,0
+medical-billing-revenue-cycle-management,Health Prime,2,58,0.034,2,1,0,0,0,1
+medical-billing-revenue-cycle-management,Promantra,2,58,0.034,2,1,0,1,0,0
+medical-billing-revenue-cycle-management,Helpware,2,58,0.034,2,1,0,1,0,0
+medical-billing-revenue-cycle-management,RCM Matter,2,58,0.034,1,0,0,2,0,0
+medical-billing-revenue-cycle-management,Prosperity Behavioral Health,2,58,0.034,1,0,0,2,0,0
+medical-billing-revenue-cycle-management,Plutus Health,2,58,0.034,1,0,0,2,0,0
+medical-billing-revenue-cycle-management,BilNow,2,58,0.034,2,1,0,0,1,0
+medical-billing-revenue-cycle-management,BillingParadise,2,58,0.034,2,0,0,0,1,1
+medical-billing-revenue-cycle-management,Medmax Technologies,2,58,0.034,2,0,1,1,0,0
+medical-billing-revenue-cycle-management,CollaborateMD,2,58,0.034,2,0,0,1,1,0
+medical-billing-revenue-cycle-management,ChartLogic,2,58,0.034,2,0,0,0,1,1
+medical-billing-revenue-cycle-management,Experian Health,2,58,0.034,2,0,1,0,1,0
+medical-billing-revenue-cycle-management,CureMed,2,58,0.034,1,2,0,0,0,0
+medical-billing-revenue-cycle-management,RXNT,2,58,0.034,2,0,0,1,0,1
+medical-billing-revenue-cycle-management,Credex Healthcare,2,58,0.034,2,0,0,1,1,0
+medical-billing-revenue-cycle-management,Psyquel,2,58,0.034,2,1,0,1,0,0
+medical-billing-revenue-cycle-management,MMBS,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,MedClaimAssist,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Portiva,1,58,0.017,1,0,0,0,0,1
+medical-billing-revenue-cycle-management,Atlantis RCM,1,58,0.017,1,1,0,0,0,0
+medical-billing-revenue-cycle-management,Outsource Accelerator,1,58,0.017,1,1,0,0,0,0
+medical-billing-revenue-cycle-management,OutsourceRCM,1,58,0.017,1,1,0,0,0,0
+medical-billing-revenue-cycle-management,Zee Medical Billing,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,FC Billing,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Medwave,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Aegis Healthcare Solutions,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Repbase,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Assured,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,OSI,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Epic Systems,1,58,0.017,1,0,1,0,0,0
+medical-billing-revenue-cycle-management,SPRY,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Oracle,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Revix MD,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Parallon,1,58,0.017,1,0,0,0,0,1
+medical-billing-revenue-cycle-management,FinThrive,1,58,0.017,1,0,0,0,0,1
+medical-billing-revenue-cycle-management,WebPT RCM,1,58,0.017,1,0,1,0,0,0
+medical-billing-revenue-cycle-management,Benchmark RCM,1,58,0.017,1,0,1,0,0,0
+medical-billing-revenue-cycle-management,CorroHealth,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Bristol HCS,1,58,0.017,1,0,0,0,0,1
+medical-billing-revenue-cycle-management,Elation EHR,1,58,0.017,1,0,0,0,0,1
+medical-billing-revenue-cycle-management,CombineHealth,1,58,0.017,1,0,1,0,0,0
+medical-billing-revenue-cycle-management,Capital Med Solutions,1,58,0.017,1,0,1,0,0,0
+medical-billing-revenue-cycle-management,Quality Healthcare Systems,1,58,0.017,1,0,0,0,0,1
+medical-billing-revenue-cycle-management,AffinityCore,1,58,0.017,1,1,0,0,0,0
+medical-billing-revenue-cycle-management,Healthrise,1,58,0.017,1,1,0,0,0,0
+medical-billing-revenue-cycle-management,Aspirion,1,58,0.017,1,0,1,0,0,0
+medical-billing-revenue-cycle-management,Honey Health,1,58,0.017,1,0,1,0,0,0
+medical-billing-revenue-cycle-management,Advocate Health RCM,1,58,0.017,1,0,1,0,0,0
+medical-billing-revenue-cycle-management,Rytsense,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Rapid Claims,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Combine Health AI,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Deloitte,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Sunknowledge Services,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,WNS,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Summit RCM,1,58,0.017,1,1,0,0,0,0
+medical-billing-revenue-cycle-management,Medical Billing United,1,58,0.017,1,1,0,0,0,0
+medical-billing-revenue-cycle-management,WeBill Health,1,58,0.017,1,1,0,0,0,0
+medical-billing-revenue-cycle-management,Pyramids Global,1,58,0.017,1,0,1,0,0,0
+medical-billing-revenue-cycle-management,MedsIT Nexus,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Smart Clinix,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Neolytix,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Cognizant,1,58,0.017,1,1,0,0,0,0
+medical-billing-revenue-cycle-management,Plumbline,1,58,0.017,1,0,1,0,0,0
+medical-billing-revenue-cycle-management,EZ MD Solutions,1,58,0.017,1,0,1,0,0,0
+medical-billing-revenue-cycle-management,athenaCollector,1,58,0.017,1,0,0,0,0,1
+medical-billing-revenue-cycle-management,RCM Experts,1,58,0.017,1,0,0,0,0,1
+medical-billing-revenue-cycle-management,Medcor,1,58,0.017,1,0,0,0,0,1
+medical-billing-revenue-cycle-management,Revele,1,58,0.017,1,0,0,0,0,1
+medical-billing-revenue-cycle-management,Med USA,1,58,0.017,1,1,0,0,0,0
+medical-billing-revenue-cycle-management,Tahor Health,1,58,0.017,1,1,0,0,0,0
+medical-billing-revenue-cycle-management,Psychiatric Billing Associates,1,58,0.017,1,0,1,0,0,0
+medical-billing-revenue-cycle-management,Behavioral Health Billing Solutions,1,58,0.017,1,0,1,0,0,0
+medical-billing-revenue-cycle-management,24/7 Medical Billing Services,1,58,0.017,1,0,1,0,0,0
+medical-billing-revenue-cycle-management,Go Medical Billing,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,BH Billing Solutions,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Medbill RCM,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Resilience Billing,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,eBridge RCM LLC,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Ensora Mental Health,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Connext,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,BOSS Healthcare,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Trupp Global,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Eldeot Info,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Tech2Globe Web Solution LLP,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Fusion Business Solutions Pvt Ltd,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,I-conicsolutions LLC,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Nisos Health,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,GA Technocare,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Seyyone,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Pacific Global,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Tekplant Infotech,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Hinduja Global,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Medphine,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Medical Billing Wholesalers,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Baruch Business Solutions,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Info Hub Consultancy Services,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Sirius Solutions Global,1,58,0.017,1,0,0,0,1,0
+medical-billing-revenue-cycle-management,TherapyNotes,1,58,0.017,1,0,0,0,0,1
+medical-billing-revenue-cycle-management,Bristol Healthcare Services,1,58,0.017,1,0,0,0,0,1
+medical-billing-revenue-cycle-management,Therapy Brands,1,58,0.017,1,0,0,0,0,1
+medical-billing-revenue-cycle-management,BehavioralProz,1,58,0.017,1,0,0,0,0,1
+medical-billing-revenue-cycle-management,Aptarro,1,58,0.017,1,0,1,0,0,0
+medical-billing-revenue-cycle-management,Guidehouse,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,NeoWork,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Global Healthcare Resource,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Huron,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,Human Medical Billing,1,58,0.017,1,0,0,1,0,0
+medical-billing-revenue-cycle-management,ImagineSoftware,1,58,0.017,1,0,0,0,0,1
+managed-detection-and-response-providers,Arctic Wolf,46,56,0.821,5,10,10,5,12,9
+managed-detection-and-response-providers,Sophos,43,56,0.768,5,9,6,4,12,12
+managed-detection-and-response-providers,CrowdStrike,41,56,0.732,5,9,7,5,10,10
+managed-detection-and-response-providers,Red Canary,25,56,0.446,5,7,8,2,3,5
+managed-detection-and-response-providers,SentinelOne,23,56,0.411,5,4,5,3,5,6
+managed-detection-and-response-providers,Rapid7,20,56,0.357,4,6,4,0,7,3
+managed-detection-and-response-providers,Expel,19,56,0.339,5,6,5,5,1,2
+managed-detection-and-response-providers,Huntress,19,56,0.339,5,4,5,4,3,3
+managed-detection-and-response-providers,eSentire,16,56,0.286,4,9,4,2,0,1
+managed-detection-and-response-providers,Palo Alto Networks,8,56,0.143,4,3,2,0,1,2
+managed-detection-and-response-providers,ESET,8,56,0.143,5,1,2,2,2,1
+managed-detection-and-response-providers,Microsoft (Defender Experts),5,56,0.089,3,3,1,0,1,0
+managed-detection-and-response-providers,Bitdefender,4,56,0.071,2,0,0,0,2,2
+managed-detection-and-response-providers,Ontinue,3,56,0.054,2,0,1,2,0,0
+managed-detection-and-response-providers,Mandiant,3,56,0.054,2,0,0,0,2,1
+managed-detection-and-response-providers,Cynet,2,56,0.036,2,1,0,0,0,1
+managed-detection-and-response-providers,Blackpoint Cyber,2,56,0.036,1,0,0,0,0,2
+managed-detection-and-response-providers,Secureworks,2,56,0.036,2,0,0,0,1,1
+managed-detection-and-response-providers,Dragos,2,56,0.036,2,0,1,0,0,1
+managed-detection-and-response-providers,LevelBlue,2,56,0.036,2,1,0,1,0,0
+managed-detection-and-response-providers,Defendify,1,56,0.018,1,0,0,1,0,0
+managed-detection-and-response-providers,Todyl,1,56,0.018,1,1,0,0,0,0
+managed-detection-and-response-providers,Kaseya MDR,1,56,0.018,1,0,0,0,0,1
+managed-detection-and-response-providers,Proficio,1,56,0.018,1,0,0,1,0,0
+managed-detection-and-response-providers,ClearDATA,1,56,0.018,1,1,0,0,0,0
+managed-detection-and-response-providers,Cantey Tech Consulting,1,56,0.018,1,1,0,0,0,0
+managed-detection-and-response-providers,Medicus IT,1,56,0.018,1,1,0,0,0,0
+managed-detection-and-response-providers,Dataprise,1,56,0.018,1,1,0,0,0,0
+managed-detection-and-response-providers,Anatomy IT,1,56,0.018,1,1,0,0,0,0
+managed-detection-and-response-providers,Ntiva,1,56,0.018,1,1,0,0,0,0
+managed-detection-and-response-providers,CereCore,1,56,0.018,1,1,0,0,0,0
+managed-detection-and-response-providers,Clearwater,1,56,0.018,1,1,0,0,0,0
+managed-detection-and-response-providers,Virteva,1,56,0.018,1,1,0,0,0,0
+managed-detection-and-response-providers,BlueVoyant,1,56,0.018,1,0,1,0,0,0
+managed-detection-and-response-providers,Invoke,1,56,0.018,1,0,0,1,0,0
+managed-detection-and-response-providers,Field Effect,1,56,0.018,1,0,0,1,0,0
+managed-detection-and-response-providers,Nozomi Networks,1,56,0.018,1,0,0,0,0,1
+managed-detection-and-response-providers,Darktrace,1,56,0.018,1,0,1,0,0,0
+managed-detection-and-response-providers,Eye Security,1,56,0.018,1,0,0,0,0,1
+managed-detection-and-response-providers,WatchGuard MDR,1,56,0.018,1,0,0,0,0,1
+managed-detection-and-response-providers,Kroll,1,56,0.018,1,1,0,0,0,0
+managed-detection-and-response-providers,Tetra Defense,1,56,0.018,1,0,1,0,0,0
+commercial-roofing-contractors,Tecta America,36,50,0.720,5,6,12,3,7,8
+commercial-roofing-contractors,CentiMark,34,50,0.680,5,6,11,2,8,7
+commercial-roofing-contractors,Nations Roof,33,50,0.660,5,6,10,4,7,6
+commercial-roofing-contractors,Baker Roofing,31,50,0.620,5,5,9,3,7,7
+commercial-roofing-contractors,Flynn Group of Companies,24,50,0.480,5,5,7,3,4,5
+commercial-roofing-contractors,Greenwood Industries,10,50,0.200,5,4,2,2,1,1
+commercial-roofing-contractors,Kalkreuth Roofing and Sheet Metal,8,50,0.160,3,2,5,1,0,0
+commercial-roofing-contractors,Simon Roofing,6,50,0.120,3,3,0,1,0,2
+commercial-roofing-contractors,RoofConnect,6,50,0.120,3,3,2,1,0,0
+commercial-roofing-contractors,Roofing Corp of America,4,50,0.080,4,1,0,1,1,1
+commercial-roofing-contractors,KPost Company,4,50,0.080,4,1,1,0,1,1
+commercial-roofing-contractors,Advanced Roofing,4,50,0.080,3,2,0,1,0,1
+commercial-roofing-contractors,Simpson Unlimited,3,50,0.060,1,3,0,0,0,0
+commercial-roofing-contractors,Skyline Roofing,3,50,0.060,1,3,0,0,0,0
+commercial-roofing-contractors,Latite Roofing,2,50,0.040,2,1,1,0,0,0
+commercial-roofing-contractors,Commercial Flat Roof Company,2,50,0.040,1,0,0,0,0,2
+commercial-roofing-contractors,JRC,2,50,0.040,2,0,1,1,0,0
+commercial-roofing-contractors,Stone Roofing Company,2,50,0.040,2,1,1,0,0,0
+commercial-roofing-contractors,Battlefield Roofing Company,2,50,0.040,1,2,0,0,0,0
+commercial-roofing-contractors,Prospect Waterproofing Company,2,50,0.040,1,2,0,0,0,0
+commercial-roofing-contractors,Benton Roofing,2,50,0.040,2,0,1,0,0,1
+commercial-roofing-contractors,A.W. Farrell & Son,1,50,0.020,1,0,1,0,0,0
+commercial-roofing-contractors,MR Roof,1,50,0.020,1,0,1,0,0,0
+commercial-roofing-contractors,Broadway Roofing,1,50,0.020,1,0,0,1,0,0
+commercial-roofing-contractors,West Roofing Systems,1,50,0.020,1,0,0,1,0,0
+commercial-roofing-contractors,BCM Roof Services,1,50,0.020,1,0,0,1,0,0
+commercial-roofing-contractors,Chamberlin Roofing & Waterproofing,1,50,0.020,1,0,0,0,1,0
+commercial-roofing-contractors,Orndorff & Spaid,1,50,0.020,1,0,0,0,1,0
+commercial-roofing-contractors,Keystone Building and Restoration,1,50,0.020,1,0,0,0,1,0
+commercial-roofing-contractors,United Roofing,1,50,0.020,1,0,0,0,1,0
+commercial-roofing-contractors,T&S Roofing Systems,1,50,0.020,1,0,0,0,0,1
+commercial-roofing-contractors,Roofing Solutions,1,50,0.020,1,0,0,1,0,0
+commercial-roofing-contractors,O'Hara's Son Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Douglass Colony Group,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Commercial Roofers Inc.,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Schreiber Corp,1,50,0.020,1,0,0,1,0,0
+commercial-roofing-contractors,Central Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Commercial Roofing Los Angeles,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Eberhard,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,DK Commercial Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Roofer Butler,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Laroof Systems,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Naples Roofing,1,50,0.020,1,0,0,0,1,0
+commercial-roofing-contractors,Try-Lock Roofing Co. Inc.,1,50,0.020,1,0,0,0,1,0
+commercial-roofing-contractors,O'Connor Contracting,1,50,0.020,1,0,0,0,1,0
+commercial-roofing-contractors,Progressive Roofing Inc,1,50,0.020,1,0,0,0,1,0
+commercial-roofing-contractors,Pioneer Roofing Systems,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Northeast Contracting Company,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,LLOUDOUN Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Woodbridge Roofers,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Legacy Roofing Services,1,50,0.020,1,0,0,0,1,0
+commercial-roofing-contractors,Jurin Roofing Services,1,50,0.020,1,0,0,0,1,0
+commercial-roofing-contractors,ADC Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,American Dream Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Hawksight Commercial Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Supreme Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Pappas Roofing & Construction,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Onyx Commercial Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,National Roofing Partners,1,50,0.020,1,0,1,0,0,0
+commercial-roofing-contractors,Hexagon Commercial Roofing,1,50,0.020,1,0,0,0,1,0
+commercial-roofing-contractors,Orian Construction and Roofing Inc.,1,50,0.020,1,0,0,0,1,0
+commercial-roofing-contractors,MainSource Roof Management,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,K. Simon Construction,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,TeamCraft Roofing,1,50,0.020,1,0,1,0,0,0
+commercial-roofing-contractors,North Face Roofs,1,50,0.020,1,0,1,0,0,0
+commercial-roofing-contractors,Prism Roof Group,1,50,0.020,1,0,1,0,0,0
+commercial-roofing-contractors,EMCOR Facilities Services,1,50,0.020,1,0,1,0,0,0
+commercial-roofing-contractors,CBRE,1,50,0.020,1,0,1,0,0,0
+commercial-roofing-contractors,JLL,1,50,0.020,1,0,1,0,0,0
+commercial-roofing-contractors,ROOF Management,1,50,0.020,1,0,0,0,0,1
+commercial-roofing-contractors,Magnum Home Services,1,50,0.020,1,0,0,0,0,1
+commercial-roofing-contractors,Moser Roofing Solutions,1,50,0.020,1,0,0,0,0,1
+commercial-roofing-contractors,Weaver Commercial Contractor,1,50,0.020,1,0,0,0,0,1
+commercial-roofing-contractors,Funderburk Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Tidwell Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,All Roofs,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,OPI,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Nicholas Flat Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,CSR Roofing Contractors,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Roofix,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Raincoat Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Conrad Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Reliable Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Economy Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,MMEI Industrial Solutions,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Siteline,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,CHU Contracting,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,MasterWorks Contractors,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,N W Martin Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,International Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,SlopePro Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Weaver Commercial Roofing,1,50,0.020,1,0,1,0,0,0
+commercial-roofing-contractors,Highland Roofing,1,50,0.020,1,0,1,0,0,0
+commercial-roofing-contractors,D.C. Taylor Co.,1,50,0.020,1,0,1,0,0,0
+commercial-roofing-contractors,Platinum Roofing,1,50,0.020,1,0,1,0,0,0
+commercial-roofing-contractors,Elevated Roofing,1,50,0.020,1,0,1,0,0,0
+commercial-roofing-contractors,Highland Commercial Roofing,1,50,0.020,1,0,0,0,0,1
+commercial-roofing-contractors,Cool Roof,1,50,0.020,1,0,0,0,0,1
+commercial-roofing-contractors,School Roofing Contractor,1,50,0.020,1,0,0,0,0,1
+commercial-roofing-contractors,CFS Roofing Services,1,50,0.020,1,0,0,0,0,1
+commercial-roofing-contractors,Collis Roofing,1,50,0.020,1,0,0,0,0,1
+commercial-roofing-contractors,Elevated Commercial Roofing,1,50,0.020,1,0,0,0,0,1
+commercial-roofing-contractors,GSM Roofing,1,50,0.020,1,0,0,0,0,1
+commercial-roofing-contractors,Monarch Construction & Roofing,1,50,0.020,1,0,0,0,0,1
+commercial-roofing-contractors,NV Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,St Joseph's Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,Noble Roofing,1,50,0.020,1,1,0,0,0,0
+commercial-roofing-contractors,RestoreMasters,1,50,0.020,1,0,1,0,0,0
+commercial-roofing-contractors,Accord Group,1,50,0.020,1,0,1,0,0,0
+commercial-roofing-contractors,Champion Commercial Roofing,1,50,0.020,1,0,1,0,0,0
+commercial-roofing-contractors,BELFOR Property Restoration,1,50,0.020,1,0,0,0,1,0
+commercial-roofing-contractors,Resolve,1,50,0.020,1,0,0,0,1,0
+commercial-roofing-contractors,Polygon,1,50,0.020,1,0,0,0,1,0
+commercial-roofing-contractors,Legacy Restoration,1,50,0.020,1,0,0,0,1,0
+commercial-roofing-contractors,Minnesota Roofing and Remodeling,1,50,0.020,1,0,0,0,1,0
+field-service-management-software,ServiceTitan,44,56,0.786,5,11,9,5,11,8
+field-service-management-software,Jobber,31,56,0.554,5,8,8,4,6,5
+field-service-management-software,Housecall Pro,30,56,0.536,5,8,7,5,6,4
+field-service-management-software,Salesforce Field Service,24,56,0.429,5,5,6,5,4,4
+field-service-management-software,Simpro,18,56,0.321,5,1,6,1,6,4
+field-service-management-software,Microsoft Dynamics 365 Field Service,17,56,0.304,5,5,5,3,2,2
+field-service-management-software,FieldPulse,14,56,0.250,4,4,4,0,2,4
+field-service-management-software,BuildOps,13,56,0.232,4,3,3,0,4,3
+field-service-management-software,ServiceMax,12,56,0.214,5,1,1,2,2,6
+field-service-management-software,Workiz,11,56,0.196,4,1,3,0,3,4
+field-service-management-software,FieldEdge,10,56,0.179,5,4,1,2,2,1
+field-service-management-software,Service Fusion,10,56,0.179,4,2,4,3,1,0
+field-service-management-software,IFS,10,56,0.179,3,4,3,3,0,0
+field-service-management-software,GorillaDesk,5,56,0.089,4,1,1,0,1,2
+field-service-management-software,ServiceNow,4,56,0.071,3,2,1,1,0,0
+field-service-management-software,FieldRoutes,4,56,0.071,4,1,1,0,1,1
+field-service-management-software,PestPac,4,56,0.071,4,1,1,0,1,1
+field-service-management-software,ServiceTrade,3,56,0.054,2,2,0,0,1,0
+field-service-management-software,Oracle,3,56,0.054,3,1,0,1,1,0
+field-service-management-software,SAP Field Service Management,3,56,0.054,2,2,1,0,0,0
+field-service-management-software,Connecteam,3,56,0.054,2,0,0,2,0,1
+field-service-management-software,Zoho FSM,3,56,0.054,2,2,0,0,0,1
+field-service-management-software,Intuit Field Service Management,3,56,0.054,3,1,1,0,0,1
+field-service-management-software,Fieldpoint,3,56,0.054,2,0,1,0,0,2
+field-service-management-software,Service Pro by MSI Data,2,56,0.036,1,0,0,0,0,2
+field-service-management-software,Zuper,2,56,0.036,2,0,0,1,0,1
+field-service-management-software,Infraspeak,2,56,0.036,1,0,0,2,0,0
+field-service-management-software,MaintainX,2,56,0.036,1,0,0,2,0,0
+field-service-management-software,QuoteIQ,2,56,0.036,2,0,0,1,1,0
+field-service-management-software,Field Promax,2,56,0.036,2,0,1,0,0,1
+field-service-management-software,Fiix,2,56,0.036,2,0,0,1,0,1
+field-service-management-software,eLogii,1,56,0.018,1,0,1,0,0,0
+field-service-management-software,Scoop,1,56,0.018,1,0,0,0,0,1
+field-service-management-software,FieldCamp,1,56,0.018,1,0,0,1,0,0
+field-service-management-software,PTC,1,56,0.018,1,1,0,0,0,0
+field-service-management-software,ReachOut Suite,1,56,0.018,1,0,0,1,0,0
+field-service-management-software,UpKeep,1,56,0.018,1,0,0,1,0,0
+field-service-management-software,Smart Service,1,56,0.018,1,0,0,0,1,0
+field-service-management-software,Method:Field Services,1,56,0.018,1,0,0,0,0,1
+field-service-management-software,Kickserv,1,56,0.018,1,0,0,0,0,1
+field-service-management-software,Tradify,1,56,0.018,1,1,0,0,0,0
+field-service-management-software,Sera,1,56,0.018,1,0,1,0,0,0
+field-service-management-software,Tofu,1,56,0.018,1,0,0,1,0,0
+field-service-management-software,Fergus,1,56,0.018,1,0,0,1,0,0
+field-service-management-software,BlueFolder,1,56,0.018,1,1,0,0,0,0
+field-service-management-software,Makula,1,56,0.018,1,0,0,1,0,0
+field-service-management-software,MPulse,1,56,0.018,1,0,0,1,0,0
+field-service-management-software,Fracttal,1,56,0.018,1,0,0,1,0,0
+field-service-management-software,Briostack,1,56,0.018,1,0,1,0,0,0
+field-service-management-software,WorkWave,1,56,0.018,1,0,0,0,1,0
+field-service-management-software,Field Nation,1,56,0.018,1,0,0,1,0,0
+field-service-management-software,Jotform,1,56,0.018,1,0,0,1,0,0
+field-service-management-software,ServicePower,1,56,0.018,1,0,0,0,0,1
+field-service-management-software,Field Ascend,1,56,0.018,1,0,0,0,0,1
+b2b-ppc-agencies-for-saas,Directive Consulting,44,59,0.746,5,12,10,7,7,8
+b2b-ppc-agencies-for-saas,Hey Digital,30,59,0.508,5,6,9,6,2,7
+b2b-ppc-agencies-for-saas,KlientBoost,28,59,0.475,5,9,7,2,5,5
+b2b-ppc-agencies-for-saas,Powered by Search,24,59,0.407,5,9,3,4,3,5
+b2b-ppc-agencies-for-saas,Refine Labs,23,59,0.390,5,8,6,2,3,4
+b2b-ppc-agencies-for-saas,SaaSHero,15,59,0.254,5,1,4,3,4,3
+b2b-ppc-agencies-for-saas,Aimers,12,59,0.203,5,4,5,1,1,1
+b2b-ppc-agencies-for-saas,Single Grain,11,59,0.186,5,3,4,1,2,1
+b2b-ppc-agencies-for-saas,NoGood,10,59,0.169,5,3,3,1,1,2
+b2b-ppc-agencies-for-saas,Kalungi,10,59,0.169,4,1,0,5,2,2
+b2b-ppc-agencies-for-saas,HawkSEM,10,59,0.169,4,0,3,2,1,4
+b2b-ppc-agencies-for-saas,Obility,9,59,0.153,5,3,2,1,2,1
+b2b-ppc-agencies-for-saas,GrowthSpree,8,59,0.136,5,3,2,1,1,1
+b2b-ppc-agencies-for-saas,TripleDart,8,59,0.136,4,3,1,1,0,3
+b2b-ppc-agencies-for-saas,Camel Digital,6,59,0.102,4,0,2,2,1,1
+b2b-ppc-agencies-for-saas,Impactable,6,59,0.102,5,2,1,1,1,1
+b2b-ppc-agencies-for-saas,Holini,4,59,0.068,4,0,1,1,1,1
+b2b-ppc-agencies-for-saas,42 Agency,4,59,0.068,4,0,1,1,1,1
+b2b-ppc-agencies-for-saas,Ironpaper,4,59,0.068,3,2,0,0,1,1
+b2b-ppc-agencies-for-saas,Disruptive Advertising,4,59,0.068,2,0,0,2,0,2
+b2b-ppc-agencies-for-saas,AdConversion,4,59,0.068,3,0,2,1,0,1
+b2b-ppc-agencies-for-saas,B2Linked,4,59,0.068,3,1,2,1,0,0
+b2b-ppc-agencies-for-saas,Omni Lab,4,59,0.068,2,1,3,0,0,0
+b2b-ppc-agencies-for-saas,Understory Agency,4,59,0.068,2,2,0,2,0,0
+b2b-ppc-agencies-for-saas,Brighter Click,4,59,0.068,3,0,1,2,0,1
+b2b-ppc-agencies-for-saas,Tinuiti,3,59,0.051,2,2,0,0,0,1
+b2b-ppc-agencies-for-saas,WebFX,3,59,0.051,3,1,0,1,1,0
+b2b-ppc-agencies-for-saas,Upraw Media,3,59,0.051,3,0,0,1,1,1
+b2b-ppc-agencies-for-saas,Bay Leaf Digital,3,59,0.051,3,1,0,1,0,1
+b2b-ppc-agencies-for-saas,Tilt Metrics,3,59,0.051,3,0,1,0,1,1
+b2b-ppc-agencies-for-saas,InterTeam Marketing,3,59,0.051,2,0,0,1,0,2
+b2b-ppc-agencies-for-saas,SmartBug Media,3,59,0.051,2,0,0,1,2,0
+b2b-ppc-agencies-for-saas,Skale,2,59,0.034,2,1,0,0,1,0
+b2b-ppc-agencies-for-saas,Grow & Convert,2,59,0.034,2,1,0,0,1,0
+b2b-ppc-agencies-for-saas,SpearGrowth,2,59,0.034,2,0,1,0,1,0
+b2b-ppc-agencies-for-saas,VSSL Agency,2,59,0.034,2,0,0,1,1,0
+b2b-ppc-agencies-for-saas,Sculpt,2,59,0.034,2,1,0,1,0,0
+b2b-ppc-agencies-for-saas,Metric Theory,2,59,0.034,2,0,1,1,0,0
+b2b-ppc-agencies-for-saas,Outshine,2,59,0.034,2,0,0,1,1,0
+b2b-ppc-agencies-for-saas,Gripped,2,59,0.034,2,0,1,1,0,0
+b2b-ppc-agencies-for-saas,MarketerHire,2,59,0.034,2,0,1,0,1,0
+b2b-ppc-agencies-for-saas,The Growth Syndicate,2,59,0.034,2,1,0,1,0,0
+b2b-ppc-agencies-for-saas,Metadata.io,2,59,0.034,2,1,0,1,0,0
+b2b-ppc-agencies-for-saas,Inturact,2,59,0.034,1,0,0,2,0,0
+b2b-ppc-agencies-for-saas,Omniscient Digital,1,59,0.017,1,1,0,0,0,0
+b2b-ppc-agencies-for-saas,Convert,1,59,0.017,1,1,0,0,0,0
+b2b-ppc-agencies-for-saas,Team 4,1,59,0.017,1,0,0,1,0,0
+b2b-ppc-agencies-for-saas,Smarketers,1,59,0.017,1,0,0,1,0,0
+b2b-ppc-agencies-for-saas,Growth Kitchen,1,59,0.017,1,0,0,1,0,0
+b2b-ppc-agencies-for-saas,Bounty Hunter,1,59,0.017,1,0,0,1,0,0
+b2b-ppc-agencies-for-saas,SaaS Agency,1,59,0.017,1,1,0,0,0,0
+b2b-ppc-agencies-for-saas,The Remarkable Agency,1,59,0.017,1,0,0,1,0,0
+b2b-ppc-agencies-for-saas,The Starr Conspiracy,1,59,0.017,1,1,0,0,0,0
+b2b-ppc-agencies-for-saas,Closed Loop,1,59,0.017,1,0,0,1,0,0
+b2b-ppc-agencies-for-saas,JumpFly,1,59,0.017,1,0,0,1,0,0
+b2b-ppc-agencies-for-saas,OneMetrik,1,59,0.017,1,0,0,0,0,1
+b2b-ppc-agencies-for-saas,B2B Rizz,1,59,0.017,1,1,0,0,0,0
+b2b-ppc-agencies-for-saas,Speedwork,1,59,0.017,1,0,0,0,1,0
+b2b-ppc-agencies-for-saas,Remotion,1,59,0.017,1,0,0,0,0,1
+b2b-ppc-agencies-for-saas,Wpromote,1,59,0.017,1,0,0,1,0,0
+b2b-ppc-agencies-for-saas,Matter Made,1,59,0.017,1,0,0,1,0,0
+b2b-ppc-agencies-for-saas,SaaS Hackers,1,59,0.017,1,1,0,0,0,0
+b2b-ppc-agencies-for-saas,GrowthPlays,1,59,0.017,1,0,1,0,0,0
+b2b-ppc-agencies-for-saas,Mayple,1,59,0.017,1,0,1,0,0,0
+b2b-ppc-agencies-for-saas,PipeRocket Digital,1,59,0.017,1,0,0,1,0,0
+b2b-ppc-agencies-for-saas,Startup Growers,1,59,0.017,1,0,0,0,1,0
+b2b-ppc-agencies-for-saas,PeerSignal,1,59,0.017,1,0,0,0,1,0
+b2b-ppc-agencies-for-saas,Klenty,1,59,0.017,1,0,1,0,0,0
+b2b-ppc-agencies-for-saas,Impression,1,59,0.017,1,0,0,1,0,0
+b2b-ppc-agencies-for-saas,Elevate Demand,1,59,0.017,1,0,0,0,1,0
+b2b-ppc-agencies-for-saas,Right Side Up,1,59,0.017,1,0,0,0,0,1
+b2b-ppc-agencies-for-saas,Uncommon Logic,1,59,0.017,1,1,0,0,0,0
+b2b-ppc-agencies-for-saas,RevenueOptix,1,59,0.017,1,1,0,0,0,0
+b2b-ppc-agencies-for-saas,Insight Media Labs,1,59,0.017,1,1,0,0,0,0
+b2b-ppc-agencies-for-saas,NP Digital,1,59,0.017,1,0,0,1,0,0
+b2b-ppc-agencies-for-saas,Brainlabs,1,59,0.017,1,0,0,1,0,0
+b2b-ppc-agencies-for-saas,Tuff Growth,1,59,0.017,1,1,0,0,0,0
+b2b-ppc-agencies-for-saas,Madison Logic,1,59,0.017,1,0,0,1,0,0
+b2b-ppc-agencies-for-saas,SeedX,1,59,0.017,1,0,0,1,0,0
+b2b-ppc-agencies-for-saas,Scalerrs,1,59,0.017,1,0,0,0,0,1
+b2b-ppc-agencies-for-saas,Walker Sands,1,59,0.017,1,0,0,0,0,1
+b2b-ppc-agencies-for-saas,Ignite Visibility,1,59,0.017,1,0,0,0,0,1
+b2b-ppc-agencies-for-saas,Bell Curve,1,59,0.017,1,0,1,0,0,0
+b2b-ppc-agencies-for-saas,SaaSLaunch,1,59,0.017,1,0,0,1,0,0
+b2b-ppc-agencies-for-saas,Marhack,1,59,0.017,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,The Riverside Company,19,57,0.333,5,6,6,2,3,2
+private-equity-firms-lower-middle-market,Trivest Partners,17,57,0.298,5,8,2,2,2,3
+private-equity-firms-lower-middle-market,Shore Capital Partners,14,57,0.246,5,3,4,1,4,2
+private-equity-firms-lower-middle-market,Serent Capital,13,57,0.228,4,2,4,0,3,4
+private-equity-firms-lower-middle-market,Blue Point Capital Partners,12,57,0.211,4,7,0,1,2,2
+private-equity-firms-lower-middle-market,Audax Private Equity,10,57,0.175,3,4,5,0,0,1
+private-equity-firms-lower-middle-market,TA Associates,10,57,0.175,5,2,4,1,1,2
+private-equity-firms-lower-middle-market,Incline Equity Partners,9,57,0.158,5,3,2,1,1,2
+private-equity-firms-lower-middle-market,Align Capital Partners,9,57,0.158,4,0,3,1,3,2
+private-equity-firms-lower-middle-market,Alpine Investors,9,57,0.158,5,2,1,1,4,1
+private-equity-firms-lower-middle-market,Accel-KKR,9,57,0.158,5,3,2,1,1,2
+private-equity-firms-lower-middle-market,Summit Partners,8,57,0.140,4,1,4,0,1,2
+private-equity-firms-lower-middle-market,Argosy Private Equity,7,57,0.123,4,2,2,0,2,1
+private-equity-firms-lower-middle-market,Mainsail Partners,7,57,0.123,3,0,1,0,3,3
+private-equity-firms-lower-middle-market,General Atlantic,7,57,0.123,4,2,2,0,2,1
+private-equity-firms-lower-middle-market,Gauge Capital,6,57,0.105,3,2,0,2,2,0
+private-equity-firms-lower-middle-market,Main Street Capital,5,57,0.088,2,0,4,0,1,0
+private-equity-firms-lower-middle-market,Thoma Bravo,5,57,0.088,4,2,1,1,0,1
+private-equity-firms-lower-middle-market,Huron Capital,5,57,0.088,3,0,3,1,0,1
+private-equity-firms-lower-middle-market,Berkshire Partners,5,57,0.088,2,4,0,1,0,0
+private-equity-firms-lower-middle-market,Kian Capital Partners,4,57,0.070,1,4,0,0,0,0
+private-equity-firms-lower-middle-market,KKR,4,57,0.070,3,1,0,2,1,0
+private-equity-firms-lower-middle-market,Linsalata Capital Partners,4,57,0.070,2,0,3,0,1,0
+private-equity-firms-lower-middle-market,Insight Partners,4,57,0.070,2,1,3,0,0,0
+private-equity-firms-lower-middle-market,The CapStreet Group,4,57,0.070,4,0,1,1,1,1
+private-equity-firms-lower-middle-market,Gryphon Investors,3,57,0.053,2,1,2,0,0,0
+private-equity-firms-lower-middle-market,H.I.G. Capital,3,57,0.053,2,1,2,0,0,0
+private-equity-firms-lower-middle-market,Argonaut Private Equity,3,57,0.053,3,0,0,1,1,1
+private-equity-firms-lower-middle-market,Clearview Capital,3,57,0.053,1,3,0,0,0,0
+private-equity-firms-lower-middle-market,Frontenac,3,57,0.053,2,2,0,0,0,1
+private-equity-firms-lower-middle-market,LLR Partners,3,57,0.053,2,0,2,0,0,1
+private-equity-firms-lower-middle-market,Pfingsten Partners,3,57,0.053,3,1,0,1,0,1
+private-equity-firms-lower-middle-market,Vista Equity Partners,3,57,0.053,3,0,1,0,1,1
+private-equity-firms-lower-middle-market,KPS Capital Partners,3,57,0.053,3,1,1,1,0,0
+private-equity-firms-lower-middle-market,ShoreView Industries,3,57,0.053,2,0,1,2,0,0
+private-equity-firms-lower-middle-market,Prospect Partners,3,57,0.053,3,0,1,1,1,0
+private-equity-firms-lower-middle-market,Bain Capital,3,57,0.053,3,1,0,0,1,1
+private-equity-firms-lower-middle-market,CIVC Partners,3,57,0.053,2,2,0,1,0,0
+private-equity-firms-lower-middle-market,Blue Sage Capital,3,57,0.053,3,1,1,0,0,1
+private-equity-firms-lower-middle-market,Trinity Hunt Partners,3,57,0.053,3,1,1,0,1,0
+private-equity-firms-lower-middle-market,Sentinel Capital Partners,2,57,0.035,2,1,0,0,1,0
+private-equity-firms-lower-middle-market,Five Elms Capital,2,57,0.035,1,0,2,0,0,0
+private-equity-firms-lower-middle-market,Advent International,2,57,0.035,1,0,0,2,0,0
+private-equity-firms-lower-middle-market,TPG,2,57,0.035,2,0,1,1,0,0
+private-equity-firms-lower-middle-market,Carlyle,2,57,0.035,1,0,0,2,0,0
+private-equity-firms-lower-middle-market,Source Capital,2,57,0.035,2,0,0,1,0,1
+private-equity-firms-lower-middle-market,Bertram Capital,2,57,0.035,2,0,0,0,1,1
+private-equity-firms-lower-middle-market,Gen Cap America,2,57,0.035,2,1,0,1,0,0
+private-equity-firms-lower-middle-market,High Road Capital Partners,2,57,0.035,1,2,0,0,0,0
+private-equity-firms-lower-middle-market,PSG Equity,2,57,0.035,2,1,1,0,0,0
+private-equity-firms-lower-middle-market,Sunstone Partners,2,57,0.035,1,2,0,0,0,0
+private-equity-firms-lower-middle-market,North Castle Partners,2,57,0.035,1,2,0,0,0,0
+private-equity-firms-lower-middle-market,Francisco Partners,2,57,0.035,2,0,1,0,0,1
+private-equity-firms-lower-middle-market,Trilantic North America,2,57,0.035,2,0,0,0,1,1
+private-equity-firms-lower-middle-market,V&A Capital,2,57,0.035,2,1,1,0,0,0
+private-equity-firms-lower-middle-market,MSouth Equity Partners,2,57,0.035,2,0,0,1,0,1
+private-equity-firms-lower-middle-market,MFG Partners,2,57,0.035,2,0,0,0,1,1
+private-equity-firms-lower-middle-market,New Heritage Capital,2,57,0.035,2,1,0,1,0,0
+private-equity-firms-lower-middle-market,Copley Equity Partners,2,57,0.035,1,2,0,0,0,0
+private-equity-firms-lower-middle-market,Brentwood Associates,2,57,0.035,2,1,0,1,0,0
+private-equity-firms-lower-middle-market,Silversmith Capital Partners,2,57,0.035,2,0,1,0,1,0
+private-equity-firms-lower-middle-market,Heritage Holding,2,57,0.035,2,1,0,1,0,0
+private-equity-firms-lower-middle-market,Baymark Partners,2,57,0.035,2,1,0,1,0,0
+private-equity-firms-lower-middle-market,Longshore Capital Partners,2,57,0.035,1,0,2,0,0,0
+private-equity-firms-lower-middle-market,Gridiron Capital,2,57,0.035,2,0,1,0,0,1
+private-equity-firms-lower-middle-market,Mason Wells,2,57,0.035,2,1,1,0,0,0
+private-equity-firms-lower-middle-market,Kinzie Capital Partners,2,57,0.035,2,0,0,1,0,1
+private-equity-firms-lower-middle-market,Cotton Creek Capital,2,57,0.035,2,1,1,0,0,0
+private-equity-firms-lower-middle-market,SunTx Capital Partners,2,57,0.035,2,1,0,0,0,1
+private-equity-firms-lower-middle-market,Surge Private Equity,2,57,0.035,2,0,1,0,1,0
+private-equity-firms-lower-middle-market,Trive Capital,2,57,0.035,2,0,0,0,1,1
+private-equity-firms-lower-middle-market,Gladstone Investment,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,EQT,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Blackstone,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Apollo,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,River Associates,1,57,0.018,1,0,0,0,1,0
+private-equity-firms-lower-middle-market,Fort Point Capital,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,Cyprium Partners,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,Branford Castle Partners,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,Rotunda Capital Partners,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,NewSpring Capital,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,MCM Capital Partners,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Rockwood Equity Partners,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,LongueVue Capital,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Main Post Partners,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,Highview Capital,1,57,0.018,1,0,0,0,1,0
+private-equity-firms-lower-middle-market,JMI Equity,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,L Catterton,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,Warburg Pincus,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,TA,1,57,0.018,1,0,0,0,1,0
+private-equity-firms-lower-middle-market,Lee Equity,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,Growth Street,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,New Water Capital,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Wynnchurch Capital,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,CORE Industrial Partners,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Platinum Equity,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Gatespan Capital Partners,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Amerigo Capital,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,FortéOne Capital,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Hinterland Capital,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Industrial Opportunity Partners,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,Monomoy Capital Partners,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,LFM Capital,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Graham Partners,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,H.I.G. Europe,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Olympus Capital,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,PNC Riverarch Capital,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,PS Capital Partners,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Riverlake Partners,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,TriWest Capital Partners,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Stephens Group,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,THI Investments,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Pritzker Private Capital,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Weinberg Capital Group,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Big Shoulders Capital,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,SouthWorth Capital Management,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Brynwood Partners,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,HCI Equity Partners,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,Spectrum Equity,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,McCarthy Capital,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Acacia Partners,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Frontier Capital,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Bregal Sagemount,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,Boathouse Capital,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,Petra Capital Partners,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,KLH Capital,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Integris Partners,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,RedBird Capital Partners,1,57,0.018,1,0,0,0,1,0
+private-equity-firms-lower-middle-market,Level Equity,1,57,0.018,1,0,0,0,1,0
+private-equity-firms-lower-middle-market,Inflexion Private Equity,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,Southfield Capital,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Stone-Goff Partners,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Tower Arch Capital,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Hidden Harbor Capital Partners,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Candescent Partners,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Shoreline Equity Partners,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,Halle Capital,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,IMB Partners,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Black Lake Capital,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Evolution Capital,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,GreyLion Capital,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,ZS Fund,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Holding Capital Group,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Permanent Equity,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Lincoln Road Global Management,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Emigrant Capital,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Tregaron Capital,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,LNC Partners,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Lead Lap Enterprises,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Transom Capital Group,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Plexus Capital,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Kepler Capital,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Court Square,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,ICV,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,Mill City Capital,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Compass Group Equity Partners,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,BDVM Capital,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Six Peak Private Equity,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Granite Creek Capital Partners,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,Water Street Healthcare Partners,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,O2 Investment Partners,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,Resilience Capital Partners,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,Goldner Hawn,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,Centerfield Capital Partners,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,Chicago Capital Partners,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,NextGen Growth Partners,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,KCM Capital Partners,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,Shorehill Capital,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,Northern Lakes Capital,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,VSS Capital Partners,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,Genesis Park,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,TSG Consumer Partners,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,JMK Consumer Growth Partners,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Cortec Group,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Battery Ventures,1,57,0.018,1,0,0,0,1,0
+private-equity-firms-lower-middle-market,K1 Investment Management,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,Ccoyotewealth.com,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Sheridan Capital Partners,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Frontier Growth,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,CVC,1,57,0.018,1,0,0,1,0,0
+private-equity-firms-lower-middle-market,Sole Source Capital,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Sky Island Capital,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Hillstar Capital,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Cordatus Capital,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Palo Duro Capital,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Valedor Partners,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Pelican Energy Partners,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Insight Equity,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Civitas Capital Group,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Rock Hill Capital,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,Platform Partners,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,DalFort Capital Partners,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,Serve Capital Partners,1,57,0.018,1,0,0,0,0,1
+private-equity-firms-lower-middle-market,Lindsay Goldberg,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Waud Capital Partners,1,57,0.018,1,1,0,0,0,0
+private-equity-firms-lower-middle-market,Wind Point Partners,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,Bessemer Investors,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,DNS Capital,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,Egis Capital,1,57,0.018,1,0,1,0,0,0
+private-equity-firms-lower-middle-market,Heartland Industrial,1,57,0.018,1,0,0,0,1,0
+sell-side-ma-advisors,Houlihan Lokey,26,58,0.448,5,8,8,2,4,4
+sell-side-ma-advisors,Lincoln International,24,58,0.414,5,7,6,4,4,3
+sell-side-ma-advisors,Harris Williams,19,58,0.328,5,7,3,3,4,2
+sell-side-ma-advisors,FOCUS Investment Banking,19,58,0.328,5,7,5,2,4,1
+sell-side-ma-advisors,Generational Equity,16,58,0.276,5,7,4,1,1,3
+sell-side-ma-advisors,William Blair,15,58,0.259,5,3,6,1,4,1
+sell-side-ma-advisors,Woodbridge International,13,58,0.224,5,1,7,2,1,2
+sell-side-ma-advisors,Calder Capital,13,58,0.224,3,3,6,0,0,4
+sell-side-ma-advisors,Windsor Drake,13,58,0.224,4,2,4,5,0,2
+sell-side-ma-advisors,Peakstone Group,12,58,0.207,5,1,3,2,5,1
+sell-side-ma-advisors,iMerge Advisors,11,58,0.190,5,1,2,5,1,2
+sell-side-ma-advisors,Software Equity Group,9,58,0.155,4,1,2,4,2,0
+sell-side-ma-advisors,Baird,9,58,0.155,4,3,3,2,1,0
+sell-side-ma-advisors,Benchmark International,8,58,0.138,4,4,2,1,0,1
+sell-side-ma-advisors,Capstone Partners,8,58,0.138,4,1,5,0,1,1
+sell-side-ma-advisors,Vista Point Advisors,8,58,0.138,5,1,2,3,1,1
+sell-side-ma-advisors,Piper Sandler,7,58,0.121,4,2,2,0,2,1
+sell-side-ma-advisors,Cain Brothers,6,58,0.103,4,2,2,1,1,0
+sell-side-ma-advisors,Intrepid Investment Bankers,6,58,0.103,4,1,3,1,0,1
+sell-side-ma-advisors,Website Closers,6,58,0.103,4,0,1,1,1,3
+sell-side-ma-advisors,Raymond James,5,58,0.086,4,1,1,1,2,0
+sell-side-ma-advisors,733Park,5,58,0.086,2,1,0,4,0,0
+sell-side-ma-advisors,B. Riley Securities,5,58,0.086,3,1,2,2,0,0
+sell-side-ma-advisors,VERTESS,5,58,0.086,5,1,1,1,1,1
+sell-side-ma-advisors,Corum Group,5,58,0.086,3,0,1,1,3,0
+sell-side-ma-advisors,Provident Healthcare Partners,5,58,0.086,5,1,1,1,1,1
+sell-side-ma-advisors,Edgemont Partners,4,58,0.069,4,1,1,1,1,0
+sell-side-ma-advisors,SDR Ventures,4,58,0.069,2,0,1,0,3,0
+sell-side-ma-advisors,MidCap Advisors,4,58,0.069,2,0,3,1,0,0
+sell-side-ma-advisors,Transact Capital Partners,4,58,0.069,1,0,0,0,4,0
+sell-side-ma-advisors,Founders Advisors,4,58,0.069,4,1,1,1,0,1
+sell-side-ma-advisors,The Braff Group,4,58,0.069,4,1,1,1,1,0
+sell-side-ma-advisors,L40°,3,58,0.052,2,2,1,0,0,0
+sell-side-ma-advisors,Stout,3,58,0.052,2,2,1,0,0,0
+sell-side-ma-advisors,Stephens,3,58,0.052,1,0,3,0,0,0
+sell-side-ma-advisors,Cornerstone Business Services,3,58,0.052,1,0,0,0,3,0
+sell-side-ma-advisors,FirePower Capital,3,58,0.052,2,0,1,2,0,0
+sell-side-ma-advisors,L40 Partners,3,58,0.052,2,0,0,2,1,0
+sell-side-ma-advisors,PMCF,3,58,0.052,2,0,2,0,0,1
+sell-side-ma-advisors,Transworld Business Advisors,3,58,0.052,3,0,1,0,1,1
+sell-side-ma-advisors,Goldman Sachs,3,58,0.052,2,0,0,0,2,1
+sell-side-ma-advisors,Stifel,2,58,0.034,2,0,1,0,1,0
+sell-side-ma-advisors,Salt Creek Advisory,2,58,0.034,1,0,0,0,2,0
+sell-side-ma-advisors,Vesticor Advisors,2,58,0.034,2,0,1,0,0,1
+sell-side-ma-advisors,Synergy Business Brokers,2,58,0.034,2,0,0,1,0,1
+sell-side-ma-advisors,Cherry Bekaert Investment Banking,2,58,0.034,1,2,0,0,0,0
+sell-side-ma-advisors,FE International,2,58,0.034,2,0,1,0,0,1
+sell-side-ma-advisors,Madison Street Capital,2,58,0.034,2,1,0,0,1,0
+sell-side-ma-advisors,Sica | Fletcher,2,58,0.034,2,0,1,0,0,1
+sell-side-ma-advisors,Auctus Capital Partners,2,58,0.034,2,0,1,0,0,1
+sell-side-ma-advisors,Anderson LeNeave & Co,2,58,0.034,2,1,0,0,0,1
+sell-side-ma-advisors,AGC Partners,2,58,0.034,2,0,1,1,0,0
+sell-side-ma-advisors,Jefferies,2,58,0.034,2,0,0,1,1,0
+sell-side-ma-advisors,PCE Investment Bankers,2,58,0.034,2,1,1,0,0,0
+sell-side-ma-advisors,Cross Keys Capital,2,58,0.034,2,1,0,1,0,0
+sell-side-ma-advisors,Physician Growth Partners,2,58,0.034,2,0,1,0,0,1
+sell-side-ma-advisors,Cascade Partners,2,58,0.034,1,0,2,0,0,0
+sell-side-ma-advisors,Morgan Stanley,2,58,0.034,2,0,0,0,1,1
+sell-side-ma-advisors,BDO Capital Advisors,2,58,0.034,2,0,1,0,0,1
+sell-side-ma-advisors,MelCap Partners,2,58,0.034,2,0,1,0,0,1
+sell-side-ma-advisors,TerraDraw,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,Cornerstone International Alliance,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,Portico Capital,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,Clearsight Advisors,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,Capital Corporation,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,Consensus Advisors,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,Golden Circle Investment Banking,1,58,0.017,1,0,0,0,0,1
+sell-side-ma-advisors,Solganick & Co.,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,Exitwise,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,BD Emerson,1,58,0.017,1,0,0,1,0,0
+sell-side-ma-advisors,Corporate Finance Associates Worldwide,1,58,0.017,1,0,0,0,1,0
+sell-side-ma-advisors,Mariner,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,Tower Partners,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,Sun Acquisitions,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,The Hatteras Group,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,Two Roads Advisors,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,Quiet Light Brokerage,1,58,0.017,1,0,0,1,0,0
+sell-side-ma-advisors,IT ExchangeNet,1,58,0.017,1,0,0,0,0,1
+sell-side-ma-advisors,ACT Capital Advisors,1,58,0.017,1,0,0,0,0,1
+sell-side-ma-advisors,Protegrity Advisors,1,58,0.017,1,0,0,0,0,1
+sell-side-ma-advisors,Carleton McKenna & Co,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,Accelerated Manufacturing M&A,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,FourBridges Capital,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,CT Acquisitions,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,Peony,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,Ad Astra Equity,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,Raincatcher,1,58,0.017,1,0,0,1,0,0
+sell-side-ma-advisors,Centergrowth,1,58,0.017,1,0,0,1,0,0
+sell-side-ma-advisors,Drake Star,1,58,0.017,1,0,0,0,1,0
+sell-side-ma-advisors,Eton Venture Services,1,58,0.017,1,0,0,0,0,1
+sell-side-ma-advisors,VR Business Brokers,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,True North M&A,1,58,0.017,1,0,0,1,0,0
+sell-side-ma-advisors,Deloitte,1,58,0.017,1,0,0,1,0,0
+sell-side-ma-advisors,Lazard,1,58,0.017,1,0,0,1,0,0
+sell-side-ma-advisors,Murphy Business,1,58,0.017,1,0,0,0,1,0
+sell-side-ma-advisors,Sunbelt Network,1,58,0.017,1,0,0,0,1,0
+sell-side-ma-advisors,Sunbelt Business Advisors,1,58,0.017,1,0,0,0,0,1
+sell-side-ma-advisors,The Rawls Group,1,58,0.017,1,0,0,0,0,1
+sell-side-ma-advisors,Pace Capital Advisors,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,Skyline Advisors,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,Blackland Advisors,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,VRA Partners,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,Trilogy M&A Advisors,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,CCG Advisors,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,Canopy Capital Advisors,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,Watertown M&A,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,Croft & Bender,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,Boxwood Partners,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,High Rock Partners,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,Pacifica Advisors,1,58,0.017,1,0,0,1,0,0
+sell-side-ma-advisors,Magnolia Mergers & Acquisitions,1,58,0.017,1,0,0,1,0,0
+sell-side-ma-advisors,Piedmont M&A Advisors,1,58,0.017,1,0,0,0,0,1
+sell-side-ma-advisors,DecisionPoint Advisors,1,58,0.017,1,0,0,0,0,1
+sell-side-ma-advisors,Bundy Group,1,58,0.017,1,0,0,0,0,1
+sell-side-ma-advisors,EDGE Business Advisors,1,58,0.017,1,0,0,0,0,1
+sell-side-ma-advisors,Covington Associates,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,Leerink Partners,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,Outcome Capital,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,M&A Healthcare Advisors,1,58,0.017,1,0,0,1,0,0
+sell-side-ma-advisors,TripleTree,1,58,0.017,1,0,0,0,1,0
+sell-side-ma-advisors,Evercore,1,58,0.017,1,0,0,0,1,0
+sell-side-ma-advisors,Centerview Partners,1,58,0.017,1,0,0,0,1,0
+sell-side-ma-advisors,Skytale Group,1,58,0.017,1,0,0,0,0,1
+sell-side-ma-advisors,Verta Advisors,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,Sun M&A,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,BMI Mergers & Acquisitions,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,MarshBerry,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,Berkshire Global Advisors,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,MidStreet,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,Brentwood Capital Advisors,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,Brown Gibbons Lang & Company,1,58,0.017,1,1,0,0,0,0
+sell-side-ma-advisors,Sun Mergers & Acquisitions,1,58,0.017,1,0,0,0,0,1
+sell-side-ma-advisors,Chelsis Financial,1,58,0.017,1,0,0,0,0,1
+sell-side-ma-advisors,N2M Capital Advisors,1,58,0.017,1,0,0,0,0,1
+sell-side-ma-advisors,Cleary Gull,1,58,0.017,1,0,1,0,0,0
+sell-side-ma-advisors,Aventis Advisors,1,58,0.017,1,0,0,1,0,0
+sell-side-ma-advisors,Marlin & Associates,1,58,0.017,1,0,0,1,0,0
+sell-side-ma-advisors,Clairfield International,1,58,0.017,1,0,0,1,0,0
+sell-side-ma-advisors,Alantra,1,58,0.017,1,0,0,1,0,0
+sell-side-ma-advisors,The Bloom Organization,1,58,0.017,1,0,0,0,1,0
+middle-market-investment-banks,Houlihan Lokey,50,59,0.847,5,12,11,5,11,11
+middle-market-investment-banks,William Blair,47,59,0.797,5,10,11,6,11,9
+middle-market-investment-banks,Harris Williams,41,59,0.695,5,10,10,4,9,8
+middle-market-investment-banks,Lincoln International,41,59,0.695,5,8,11,4,10,8
+middle-market-investment-banks,Baird,40,59,0.678,5,9,10,4,8,9
+middle-market-investment-banks,Piper Sandler,39,59,0.661,5,9,10,5,7,8
+middle-market-investment-banks,Jefferies,28,59,0.475,5,7,7,4,4,6
+middle-market-investment-banks,Raymond James,26,59,0.441,5,5,9,4,4,4
+middle-market-investment-banks,Stifel,25,59,0.424,5,5,8,5,3,4
+middle-market-investment-banks,Capstone Partners,10,59,0.169,4,4,4,1,0,1
+middle-market-investment-banks,KBW,9,59,0.153,4,0,4,2,1,2
+middle-market-investment-banks,Goldman Sachs,9,59,0.153,4,2,1,4,2,0
+middle-market-investment-banks,Moelis & Company,8,59,0.136,5,2,2,2,1,1
+middle-market-investment-banks,Cain Brothers,8,59,0.136,4,3,2,0,2,1
+middle-market-investment-banks,FOCUS Investment Banking,7,59,0.119,4,2,1,2,0,2
+middle-market-investment-banks,Solomon Partners,6,59,0.102,4,1,2,2,0,1
+middle-market-investment-banks,JPMorgan,6,59,0.102,5,2,1,1,1,1
+middle-market-investment-banks,Provident Healthcare Partners,6,59,0.102,5,2,1,1,1,1
+middle-market-investment-banks,Rothschild & Co,5,59,0.085,4,1,2,1,1,0
+middle-market-investment-banks,KeyBanc Capital Markets,5,59,0.085,3,1,2,0,2,0
+middle-market-investment-banks,TD Cowen,5,59,0.085,4,0,2,1,1,1
+middle-market-investment-banks,Peakstone Group,5,59,0.085,3,0,3,1,0,1
+middle-market-investment-banks,Canaccord Genuity,5,59,0.085,3,3,1,0,1,0
+middle-market-investment-banks,Evercore,4,59,0.068,2,3,1,0,0,0
+middle-market-investment-banks,Citizens Capital Markets,4,59,0.068,3,1,2,0,1,0
+middle-market-investment-banks,Morgan Stanley,4,59,0.068,3,2,1,1,0,0
+middle-market-investment-banks,Intrepid Investment Bankers,4,59,0.068,4,1,1,1,0,1
+middle-market-investment-banks,Brown Gibbons Lang & Company,3,59,0.051,1,3,0,0,0,0
+middle-market-investment-banks,The Advisory,3,59,0.051,2,1,0,2,0,0
+middle-market-investment-banks,Windsor Drake,3,59,0.051,2,0,0,2,0,1
+middle-market-investment-banks,Drake Star Partners,3,59,0.051,3,1,1,0,1,0
+middle-market-investment-banks,Meritage Partners,3,59,0.051,2,0,0,2,0,1
+middle-market-investment-banks,Mesirow,3,59,0.051,3,1,1,0,0,1
+middle-market-investment-banks,Clearwater International,3,59,0.051,3,0,1,1,0,1
+middle-market-investment-banks,Cascadia Capital,3,59,0.051,1,0,3,0,0,0
+middle-market-investment-banks,AGC Partners,3,59,0.051,3,1,1,1,0,0
+middle-market-investment-banks,Software Equity Group,3,59,0.051,3,1,1,1,0,0
+middle-market-investment-banks,Guggenheim Securities,3,59,0.051,3,0,1,1,0,1
+middle-market-investment-banks,Edgemont Partners,3,59,0.051,3,1,1,1,0,0
+middle-market-investment-banks,The Braff Group,3,59,0.051,3,1,0,1,0,1
+middle-market-investment-banks,Tower Partners,2,59,0.034,2,1,0,1,0,0
+middle-market-investment-banks,Carnegie Point M&A,2,59,0.034,2,1,0,1,0,0
+middle-market-investment-banks,Truist Securities,2,59,0.034,2,1,1,0,0,0
+middle-market-investment-banks,Wells Fargo Securities,2,59,0.034,1,0,2,0,0,0
+middle-market-investment-banks,RBC Capital Markets,2,59,0.034,2,0,1,1,0,0
+middle-market-investment-banks,Wedbush,2,59,0.034,2,0,1,1,0,0
+middle-market-investment-banks,Stout,2,59,0.034,1,2,0,0,0,0
+middle-market-investment-banks,PwC,2,59,0.034,2,0,1,1,0,0
+middle-market-investment-banks,KPMG,2,59,0.034,2,0,1,1,0,0
+middle-market-investment-banks,Deloitte,2,59,0.034,2,0,1,1,0,0
+middle-market-investment-banks,EY,2,59,0.034,2,0,1,1,0,0
+middle-market-investment-banks,Lazard,2,59,0.034,1,0,2,0,0,0
+middle-market-investment-banks,Cornerstone Business Services,2,59,0.034,1,0,0,2,0,0
+middle-market-investment-banks,Madison Street Capital,2,59,0.034,1,0,0,2,0,0
+middle-market-investment-banks,SDR Ventures,2,59,0.034,1,0,0,2,0,0
+middle-market-investment-banks,BellMark Partners,2,59,0.034,2,0,1,0,0,1
+middle-market-investment-banks,Auctus Capital Partners,2,59,0.034,2,0,0,1,0,1
+middle-market-investment-banks,D.A. Davidson,2,59,0.034,1,0,2,0,0,0
+middle-market-investment-banks,LionTree,2,59,0.034,1,0,2,0,0,0
+middle-market-investment-banks,Insight Partners,2,59,0.034,2,0,0,0,1,1
+middle-market-investment-banks,TA Associates,2,59,0.034,2,0,0,0,1,1
+middle-market-investment-banks,JMI Equity,2,59,0.034,2,0,0,0,1,1
+middle-market-investment-banks,Summit Partners,2,59,0.034,2,0,0,0,1,1
+middle-market-investment-banks,CIBC Capital Markets,2,59,0.034,1,2,0,0,0,0
+middle-market-investment-banks,TripleTree,2,59,0.034,2,0,0,1,1,0
+middle-market-investment-banks,Cross Keys Capital,2,59,0.034,2,1,0,1,0,0
+middle-market-investment-banks,Greif & Co.,2,59,0.034,2,0,1,0,0,1
+middle-market-investment-banks,Peak Technology Partners,2,59,0.034,2,0,0,1,0,1
+middle-market-investment-banks,Solganick & Co.,2,59,0.034,2,0,0,1,0,1
+middle-market-investment-banks,Perella Weinberg Partners,1,59,0.017,1,1,0,0,0,0
+middle-market-investment-banks,D.A. Davidson & Co.,1,59,0.017,1,1,0,0,0,0
+middle-market-investment-banks,BMO Capital Markets,1,59,0.017,1,0,1,0,0,0
+middle-market-investment-banks,BDO,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Oppenheimer,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Sandler O'Neill,1,59,0.017,1,0,0,0,1,0
+middle-market-investment-banks,Marathon Capital,1,59,0.017,1,0,0,0,1,0
+middle-market-investment-banks,Ziegler,1,59,0.017,1,1,0,0,0,0
+middle-market-investment-banks,L40 Partners,1,59,0.017,1,0,0,0,0,1
+middle-market-investment-banks,Mariner,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Flatirons Capital Advisors,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Restoration Business Advisors,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,P&M Corporate Finance,1,59,0.017,1,1,0,0,0,0
+middle-market-investment-banks,KippsDeSanto,1,59,0.017,1,1,0,0,0,0
+middle-market-investment-banks,KAL Capital Markets,1,59,0.017,1,1,0,0,0,0
+middle-market-investment-banks,The McLean Group,1,59,0.017,1,1,0,0,0,0
+middle-market-investment-banks,Grace Matthews,1,59,0.017,1,1,0,0,0,0
+middle-market-investment-banks,Miller Buckfire,1,59,0.017,1,0,1,0,0,0
+middle-market-investment-banks,MelCap Partners,1,59,0.017,1,0,1,0,0,0
+middle-market-investment-banks,Evangeline Securities,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Cascade Partners,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,FINNEA Group,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Vercor,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Oberon Securities,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Hanover Partners,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,The Edgewater Funds,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Heritage Holding,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Caravel Capital,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Hill View Partners,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,TREP Advisors,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Good Hope Advisors,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,PMCF,1,59,0.017,1,0,0,0,0,1
+middle-market-investment-banks,Shea & Company,1,59,0.017,1,1,0,0,0,0
+middle-market-investment-banks,AQ Technology Partners,1,59,0.017,1,1,0,0,0,0
+middle-market-investment-banks,Union Square Advisors,1,59,0.017,1,0,1,0,0,0
+middle-market-investment-banks,Qatalyst Partners,1,59,0.017,1,0,1,0,0,0
+middle-market-investment-banks,FT Partners,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,William Hood & Company,1,59,0.017,1,0,0,0,1,0
+middle-market-investment-banks,Pacific Crest,1,59,0.017,1,0,0,0,1,0
+middle-market-investment-banks,GP Bullhound,1,59,0.017,1,0,0,0,1,0
+middle-market-investment-banks,J.P. Morgan,1,59,0.017,1,0,0,0,1,0
+middle-market-investment-banks,Francisco Partners,1,59,0.017,1,0,0,0,1,0
+middle-market-investment-banks,Accel-KKR,1,59,0.017,1,0,0,0,0,1
+middle-market-investment-banks,Dresner Partners,1,59,0.017,1,1,0,0,0,0
+middle-market-investment-banks,Quadriga,1,59,0.017,1,1,0,0,0,0
+middle-market-investment-banks,VERTESS,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Bourne Partners,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Physician Growth Partners,1,59,0.017,1,0,0,0,0,1
+middle-market-investment-banks,CG Sawaya Partners,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,The Sage Group,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,SSG Capital Advisors,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Consensus,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Configure Partners,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Hilco Global,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Alexander Hutton,1,59,0.017,1,0,1,0,0,0
+middle-market-investment-banks,CLA Meridian Capital,1,59,0.017,1,0,1,0,0,0
+middle-market-investment-banks,Objective IBV,1,59,0.017,1,0,1,0,0,0
+middle-market-investment-banks,DelMorgan & Co,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Global Capital Markets,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Atlas Technology Group,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,41 North,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,Deal Capital,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,InvestmentBank.com,1,59,0.017,1,0,0,1,0,0
+middle-market-investment-banks,CriticalPoint Partners,1,59,0.017,1,0,0,0,0,1
+middle-market-investment-banks,Telegraph Hill Advisors,1,59,0.017,1,0,0,0,0,1
+middle-market-investment-banks,Plethora Businesses,1,59,0.017,1,0,0,0,0,1
+middle-market-investment-banks,Keefe Bruyette & Woods,1,59,0.017,1,0,1,0,0,0
+middle-market-investment-banks,GCA Altium,1,59,0.017,1,0,1,0,0,0
+middle-market-investment-banks,DC Advisory,1,59,0.017,1,0,1,0,0,0
+middle-market-investment-banks,Citi,1,59,0.017,1,0,0,0,1,0
+middle-market-investment-banks,Kroll,1,59,0.017,1,1,0,0,0,0
+middle-market-investment-banks,Harney Capital,1,59,0.017,1,0,1,0,0,0
+middle-market-investment-banks,PJT Partners,1,59,0.017,1,0,0,0,1,0
+middle-market-investment-banks,Tridia Partners,1,59,0.017,1,1,0,0,0,0
+middle-market-investment-banks,733Park,1,59,0.017,1,0,1,0,0,0
+middle-market-investment-banks,Financo,1,59,0.017,1,0,1,0,0,0
+middle-market-investment-banks,SVB Securities,1,59,0.017,1,0,1,0,0,0
+middle-market-investment-banks,Leerink,1,59,0.017,1,0,1,0,0,0
+middle-market-investment-banks,M. Klein & Co.,1,59,0.017,1,0,1,0,0,0
+employee-benefits-brokers,Marsh McLennan Agency,37,58,0.638,5,10,7,2,10,8
+employee-benefits-brokers,OneDigital,36,58,0.621,5,7,10,1,10,8
+employee-benefits-brokers,USI Insurance Services,32,58,0.552,5,7,9,3,8,5
+employee-benefits-brokers,Gallagher,31,58,0.534,5,7,7,5,6,6
+employee-benefits-brokers,HUB International,29,58,0.500,5,6,6,5,8,4
+employee-benefits-brokers,Lockton,24,58,0.414,5,7,3,5,4,5
+employee-benefits-brokers,Alliant Insurance Services,24,58,0.414,5,3,7,5,5,4
+employee-benefits-brokers,NFP,23,58,0.397,4,6,10,0,4,3
+employee-benefits-brokers,Nava Benefits,19,58,0.328,5,1,8,1,4,5
+employee-benefits-brokers,Mercer,18,58,0.310,5,4,5,3,2,4
+employee-benefits-brokers,Aon,18,58,0.310,5,6,3,3,2,4
+employee-benefits-brokers,Sequoia Consulting Group,11,58,0.190,4,1,6,0,3,1
+employee-benefits-brokers,WTW,10,58,0.172,4,1,3,0,3,3
+employee-benefits-brokers,Ignition Benefits,7,58,0.121,4,0,1,3,1,2
+employee-benefits-brokers,Woodruff Sawyer,6,58,0.103,3,1,4,0,1,0
+employee-benefits-brokers,Brown & Brown,6,58,0.103,4,1,0,2,1,2
+employee-benefits-brokers,TriNet,4,58,0.069,2,0,2,0,0,2
+employee-benefits-brokers,Triton Benefits & HR Solutions,4,58,0.069,2,0,1,3,0,0
+employee-benefits-brokers,Rippling,3,58,0.052,2,0,2,0,0,1
+employee-benefits-brokers,Justworks,3,58,0.052,2,0,2,0,0,1
+employee-benefits-brokers,Connor & Gallagher OneSource,3,58,0.052,1,0,0,3,0,0
+employee-benefits-brokers,Bennie,3,58,0.052,2,1,2,0,0,0
+employee-benefits-brokers,Alera Group,3,58,0.052,2,0,0,0,1,2
+employee-benefits-brokers,Apex Benefits,2,58,0.034,2,0,0,1,0,1
+employee-benefits-brokers,Leavitt Group,2,58,0.034,1,0,0,2,0,0
+employee-benefits-brokers,PuzzleHR,2,58,0.034,1,0,0,2,0,0
+employee-benefits-brokers,Innovo Benefits Group,2,58,0.034,2,1,0,1,0,0
+employee-benefits-brokers,Selerix,2,58,0.034,2,1,0,0,0,1
+employee-benefits-brokers,EPIC Insurance Brokers,2,58,0.034,2,1,0,1,0,0
+employee-benefits-brokers,CBIZ,1,58,0.017,1,0,0,1,0,0
+employee-benefits-brokers,ParetoHealth,1,58,0.017,1,0,1,0,0,0
+employee-benefits-brokers,Acrisure,1,58,0.017,1,0,0,1,0,0
+employee-benefits-brokers,"BenefitsDallas, Inc",1,58,0.017,1,1,0,0,0,0
+employee-benefits-brokers,Bear Benefits,1,58,0.017,1,1,0,0,0,0
+employee-benefits-brokers,Holloway Benefit Concepts,1,58,0.017,1,1,0,0,0,0
+employee-benefits-brokers,iSure,1,58,0.017,1,1,0,0,0,0
+employee-benefits-brokers,Swingle Collins & Associates,1,58,0.017,1,1,0,0,0,0
+employee-benefits-brokers,BenefitMall,1,58,0.017,1,1,0,0,0,0
+employee-benefits-brokers,Assured Benefits Administrators,1,58,0.017,1,1,0,0,0,0
+employee-benefits-brokers,Higginbotham,1,58,0.017,1,0,0,1,0,0
+employee-benefits-brokers,Decisely,1,58,0.017,1,0,0,0,0,1
+employee-benefits-brokers,Insperity,1,58,0.017,1,0,0,0,0,1
+employee-benefits-brokers,ADP TotalSource,1,58,0.017,1,0,0,0,0,1
+employee-benefits-brokers,Business Benefits Group,1,58,0.017,1,0,1,0,0,0
+employee-benefits-brokers,Horton Group,1,58,0.017,1,0,1,0,0,0
+employee-benefits-brokers,Lewis & Palmer Benefits,1,58,0.017,1,0,0,1,0,0
+employee-benefits-brokers,Victor Insures You LLC,1,58,0.017,1,0,0,1,0,0
+employee-benefits-brokers,Marsha Marrullier,1,58,0.017,1,0,0,1,0,0
+employee-benefits-brokers,Core Benefits,1,58,0.017,1,0,0,1,0,0
+employee-benefits-brokers,Troy Benefits Consulting,1,58,0.017,1,1,0,0,0,0
+employee-benefits-brokers,Boston Benefit Partners,1,58,0.017,1,1,0,0,0,0
+employee-benefits-brokers,Benefit Quest,1,58,0.017,1,1,0,0,0,0
+employee-benefits-brokers,BSB Consultants,1,58,0.017,1,1,0,0,0,0
+employee-benefits-brokers,Risk Placement Services,1,58,0.017,1,0,1,0,0,0
+employee-benefits-brokers,Hilb Group,1,58,0.017,1,0,1,0,0,0
+employee-benefits-brokers,Starkweather & Shepley,1,58,0.017,1,0,1,0,0,0
+employee-benefits-brokers,Greystone Benefits,1,58,0.017,1,0,0,1,0,0
+employee-benefits-brokers,TDA Benefits,1,58,0.017,1,0,0,1,0,0
+employee-benefits-brokers,Cross Insurance,1,58,0.017,1,0,0,1,0,0
+employee-benefits-brokers,Blue Hill Benefits,1,58,0.017,1,0,0,1,0,0
+employee-benefits-brokers,Employee Navigator,1,58,0.017,1,1,0,0,0,0
+employee-benefits-brokers,PlanSource,1,58,0.017,1,1,0,0,0,0
+employee-benefits-brokers,bswift,1,58,0.017,1,1,0,0,0,0
+employee-benefits-brokers,Businessolver,1,58,0.017,1,1,0,0,0,0
+employee-benefits-brokers,ADP,1,58,0.017,1,0,0,0,0,1
+employee-benefits-brokers,Paylocity,1,58,0.017,1,0,0,0,0,1
+employee-benefits-brokers,BambooHR,1,58,0.017,1,0,0,0,0,1
+employee-benefits-brokers,Keenan,1,58,0.017,1,0,0,1,0,0
+employee-benefits-brokers,Trion Group,1,58,0.017,1,0,0,1,0,0
+employee-benefits-brokers,Corporate Synergies,1,58,0.017,1,0,0,1,0,0
+employee-benefits-brokers,G&A Benefits,1,58,0.017,1,0,0,1,0,0
+employee-benefits-brokers,Risk Strategies,1,58,0.017,1,0,0,0,0,1
+employee-benefits-brokers,Spherient Advisors,1,58,0.017,1,1,0,0,0,0
+employee-benefits-brokers,Capital Group Benefits,1,58,0.017,1,1,0,0,0,0
+commercial-insurance-brokers,Marsh McLennan,38,55,0.691,5,8,9,6,9,6
+commercial-insurance-brokers,Gallagher,36,55,0.655,5,8,5,6,10,7
+commercial-insurance-brokers,Hub International,36,55,0.655,5,5,11,3,10,7
+commercial-insurance-brokers,Lockton,33,55,0.600,5,9,8,6,4,6
+commercial-insurance-brokers,USI Insurance Services,29,55,0.527,5,6,8,2,7,6
+commercial-insurance-brokers,Aon,27,55,0.491,5,6,8,6,4,3
+commercial-insurance-brokers,Alliant Insurance Services,27,55,0.491,5,5,8,3,7,4
+commercial-insurance-brokers,Brown & Brown,19,55,0.345,5,4,4,3,4,4
+commercial-insurance-brokers,WTW,18,55,0.327,5,4,7,3,2,2
+commercial-insurance-brokers,Acrisure,12,55,0.218,5,3,1,3,2,3
+commercial-insurance-brokers,EPIC Insurance Brokers & Consultants,7,55,0.127,5,1,3,1,1,1
+commercial-insurance-brokers,NFP,5,55,0.091,4,1,1,2,0,1
+commercial-insurance-brokers,IMA Financial Group,5,55,0.091,4,2,1,1,0,1
+commercial-insurance-brokers,Embroker,5,55,0.091,4,1,2,0,1,1
+commercial-insurance-brokers,Newfront,4,55,0.073,2,0,3,0,0,1
+commercial-insurance-brokers,Woodruff Sawyer,4,55,0.073,2,0,3,0,0,1
+commercial-insurance-brokers,Truck Writers,4,55,0.073,4,1,1,0,1,1
+commercial-insurance-brokers,Cottingham & Butler,3,55,0.055,3,1,1,0,0,1
+commercial-insurance-brokers,Hylant,3,55,0.055,2,1,2,0,0,0
+commercial-insurance-brokers,The Hartford,3,55,0.055,2,0,0,2,0,1
+commercial-insurance-brokers,NEXT Insurance (ERGO NEXT),3,55,0.055,3,0,1,1,0,1
+commercial-insurance-brokers,Higginbotham,3,55,0.055,2,0,0,1,0,2
+commercial-insurance-brokers,The Baldwin Group,3,55,0.055,3,1,1,1,0,0
+commercial-insurance-brokers,Liberty Mutual,3,55,0.055,3,1,0,1,0,1
+commercial-insurance-brokers,Vouch,3,55,0.055,3,1,1,0,1,0
+commercial-insurance-brokers,Reliance Partners,3,55,0.055,3,0,1,0,1,1
+commercial-insurance-brokers,Hub,2,55,0.036,1,2,0,0,0,0
+commercial-insurance-brokers,Simply Business,2,55,0.036,2,0,1,1,0,0
+commercial-insurance-brokers,Hiscox,2,55,0.036,2,0,0,1,0,1
+commercial-insurance-brokers,biBERK,2,55,0.036,2,0,0,1,0,1
+commercial-insurance-brokers,Chubb,2,55,0.036,2,0,0,1,0,1
+commercial-insurance-brokers,Progressive Commercial,2,55,0.036,2,1,0,1,0,0
+commercial-insurance-brokers,Coalition,2,55,0.036,2,0,0,0,1,1
+commercial-insurance-brokers,Leavitt Pacific Insurance Brokers,2,55,0.036,2,1,1,0,0,0
+commercial-insurance-brokers,Leavitt Group,2,55,0.036,1,0,2,0,0,0
+commercial-insurance-brokers,Amwins,2,55,0.036,2,1,0,1,0,0
+commercial-insurance-brokers,Alera Group,2,55,0.036,2,1,0,1,0,0
+commercial-insurance-brokers,Broadway Insurance Services,1,55,0.018,1,0,0,1,0,0
+commercial-insurance-brokers,Alpha Root,1,55,0.018,1,0,0,1,0,0
+commercial-insurance-brokers,Honig Conte Porrino Insurance,1,55,0.018,1,0,0,1,0,0
+commercial-insurance-brokers,Southwestern Insurance,1,55,0.018,1,0,0,1,0,0
+commercial-insurance-brokers,Fullsteam Insurance Brokerage,1,55,0.018,1,0,0,1,0,0
+commercial-insurance-brokers,Frontier Risk Group,1,55,0.018,1,0,0,1,0,0
+commercial-insurance-brokers,Cyber Armada,1,55,0.018,1,0,0,1,0,0
+commercial-insurance-brokers,Assurex Global,1,55,0.018,1,0,0,0,0,1
+commercial-insurance-brokers,M3 Insurance,1,55,0.018,1,0,0,0,0,1
+commercial-insurance-brokers,The Horton Group,1,55,0.018,1,0,0,0,0,1
+commercial-insurance-brokers,Tivly,1,55,0.018,1,0,0,1,0,0
+commercial-insurance-brokers,Thimble,1,55,0.018,1,0,0,1,0,0
+commercial-insurance-brokers,Trusted Choice,1,55,0.018,1,0,0,1,0,0
+commercial-insurance-brokers,Loudoun Insurance Group LLC,1,55,0.018,1,1,0,0,0,0
+commercial-insurance-brokers,Dulles Insurance Services,1,55,0.018,1,1,0,0,0,0
+commercial-insurance-brokers,Otis Insurance Solutions,1,55,0.018,1,1,0,0,0,0
+commercial-insurance-brokers,Moore Clemens and Co. Inc,1,55,0.018,1,1,0,0,0,0
+commercial-insurance-brokers,Founders Shield,1,55,0.018,1,0,1,0,0,0
+commercial-insurance-brokers,Preferred Insurance,1,55,0.018,1,1,0,0,0,0
+commercial-insurance-brokers,Zurich North America,1,55,0.018,1,0,0,0,0,1
+commercial-insurance-brokers,Travelers,1,55,0.018,1,0,0,0,0,1
+commercial-insurance-brokers,Bowen Miclette Britt,1,55,0.018,1,0,0,0,0,1
+commercial-insurance-brokers,OnePark Risk,1,55,0.018,1,1,0,0,0,0
+commercial-insurance-brokers,Founder Shield,1,55,0.018,1,0,1,0,0,0
+commercial-insurance-brokers,At-Bay,1,55,0.018,1,0,0,0,0,1
+commercial-insurance-brokers,Resilience,1,55,0.018,1,0,0,0,0,1
+commercial-insurance-brokers,Golden Benchmark Insurance Services,1,55,0.018,1,1,0,0,0,0
+commercial-insurance-brokers,Focus West Insurance Solutions,1,55,0.018,1,1,0,0,0,0
+commercial-insurance-brokers,Apex Risk & Insurance Services,1,55,0.018,1,1,0,0,0,0
+commercial-insurance-brokers,Core Brokers,1,55,0.018,1,1,0,0,0,0
+commercial-insurance-brokers,Van Beurden Insurance Services,1,55,0.018,1,0,0,1,0,0
+commercial-insurance-brokers,ACI Commercial Insurance Broker,1,55,0.018,1,0,0,1,0,0
+commercial-insurance-brokers,Costello & Sons Insurance Brokers,1,55,0.018,1,0,0,1,0,0
+commercial-insurance-brokers,The Liberty Company Insurance Brokers,1,55,0.018,1,0,0,0,1,0
+commercial-insurance-brokers,Glacier Point Insurance,1,55,0.018,1,0,0,0,0,1
+commercial-insurance-brokers,ABD Insurance & Financial Services,1,55,0.018,1,0,0,0,0,1
+commercial-insurance-brokers,James G. Parker Insurance Associates,1,55,0.018,1,0,0,0,0,1
+commercial-insurance-brokers,AssuredPartners,1,55,0.018,1,1,0,0,0,0
+commercial-insurance-brokers,Risk Strategies,1,55,0.018,1,1,0,0,0,0
+commercial-insurance-brokers,BroadStreet Partners,1,55,0.018,1,0,0,1,0,0
+commercial-insurance-brokers,OneDigital,1,55,0.018,1,0,0,1,0,0
+commercial-insurance-brokers,Trucordia,1,55,0.018,1,0,0,1,0,0
+commercial-insurance-brokers,Sentry Insurance,1,55,0.018,1,1,0,0,0,0
+commercial-insurance-brokers,National Interstate Insurance,1,55,0.018,1,1,0,0,0,0
+commercial-insurance-brokers,Old Republic Insurance Group,1,55,0.018,1,1,0,0,0,0
+commercial-insurance-brokers,Risk Placement Services,1,55,0.018,1,0,1,0,0,0
+commercial-insurance-brokers,World Insurance Associates,1,55,0.018,1,0,0,0,1,0
+commercial-insurance-brokers,Specialty Carrier Access,1,55,0.018,1,0,0,0,1,0
+commercial-insurance-brokers,Great West Casualty,1,55,0.018,1,0,0,0,0,1
+commercial-insurance-brokers,KMRD Partners,1,55,0.018,1,0,0,1,0,0
+commercial-insurance-brokers,Edgewood Healthcare Advisors,1,55,0.018,1,0,1,0,0,0
+commercial-insurance-brokers,Keenan,1,55,0.018,1,0,1,0,0,0
+small-business-insurance-providers,The Hartford,53,57,0.930,5,11,12,8,10,12
+small-business-insurance-providers,NEXT Insurance (ERGO NEXT),53,57,0.930,5,12,11,8,11,11
+small-business-insurance-providers,Hiscox,42,57,0.737,5,10,9,7,6,10
+small-business-insurance-providers,biBERK,30,57,0.526,5,9,7,5,2,7
+small-business-insurance-providers,Travelers,22,57,0.386,5,4,7,2,5,4
+small-business-insurance-providers,Chubb,19,57,0.333,5,6,7,1,2,3
+small-business-insurance-providers,Nationwide,15,57,0.263,4,6,0,2,4,3
+small-business-insurance-providers,Simply Business,15,57,0.263,5,3,4,3,4,1
+small-business-insurance-providers,Thimble,14,57,0.246,5,3,3,5,2,1
+small-business-insurance-providers,Progressive Commercial,13,57,0.228,5,4,2,1,3,3
+small-business-insurance-providers,Insureon,7,57,0.123,3,1,4,2,0,0
+small-business-insurance-providers,Liberty Mutual,6,57,0.105,2,0,4,0,2,0
+small-business-insurance-providers,Vouch,4,57,0.070,4,1,1,1,1,0
+small-business-insurance-providers,Acuity,3,57,0.053,3,0,1,1,1,0
+small-business-insurance-providers,Embroker,3,57,0.053,3,0,0,1,1,1
+small-business-insurance-providers,CoverWallet,2,57,0.035,1,0,2,0,0,0
+small-business-insurance-providers,Pie Insurance,2,57,0.035,2,0,0,0,1,1
+small-business-insurance-providers,Founder Shield,2,57,0.035,2,1,0,1,0,0
+small-business-insurance-providers,Coverdash,2,57,0.035,2,0,1,0,0,1
+small-business-insurance-providers,Farmers,1,57,0.018,1,0,0,1,0,0
+small-business-insurance-providers,Allianz,1,57,0.018,1,0,0,1,0,0
+small-business-insurance-providers,Cincinnati Insurance,1,57,0.018,1,0,0,1,0,0
+small-business-insurance-providers,Allstate,1,57,0.018,1,0,0,0,0,1
+small-business-insurance-providers,AmTrust,1,57,0.018,1,0,0,0,1,0
+small-business-insurance-providers,BistroInsur,1,57,0.018,1,0,1,0,0,0
+small-business-insurance-providers,FLIP,1,57,0.018,1,0,0,0,0,1
+small-business-insurance-providers,CNA,1,57,0.018,1,0,1,0,0,0
+small-business-insurance-providers,Tivly,1,57,0.018,1,0,0,1,0,0
+small-business-insurance-providers,Assureful,1,57,0.018,1,0,0,0,0,1
+small-business-insurance-providers,BizInsure,1,57,0.018,1,0,0,1,0,0
+small-business-insurance-providers,Accent Insurance,1,57,0.018,1,0,0,0,1,0
+small-business-insurance-providers,Elite Business Insurance,1,57,0.018,1,0,0,0,1,0
+small-business-insurance-providers,Florida Commercial Insurance Agency,1,57,0.018,1,0,0,0,1,0
+commercial-solar-installers,Solar Landscape,12,55,0.218,5,2,3,3,2,2
+commercial-solar-installers,SOLV Energy,8,55,0.145,5,3,2,1,1,1
+commercial-solar-installers,Standard Solar,8,55,0.145,3,3,4,0,1,0
+commercial-solar-installers,Freedom Solar Power,8,55,0.145,4,2,2,0,1,3
+commercial-solar-installers,NextEra Energy Resources,7,55,0.127,3,0,1,0,5,1
+commercial-solar-installers,SunPower,7,55,0.127,4,2,3,0,1,1
+commercial-solar-installers,Teichert Solar,6,55,0.109,3,1,2,3,0,0
+commercial-solar-installers,MARS Energy Group,6,55,0.109,2,0,4,2,0,0
+commercial-solar-installers,Greenskies Clean Focus,6,55,0.109,3,1,4,0,0,1
+commercial-solar-installers,Ameresco,5,55,0.091,3,3,1,0,0,1
+commercial-solar-installers,GreenSpark Solar,5,55,0.091,3,2,2,0,1,0
+commercial-solar-installers,DCE Services,5,55,0.091,3,1,1,3,0,0
+commercial-solar-installers,Mortenson,5,55,0.091,4,1,2,0,1,1
+commercial-solar-installers,Cypress Creek Renewables,5,55,0.091,2,0,0,0,4,1
+commercial-solar-installers,TENCO SOLAR,5,55,0.091,5,1,1,1,1,1
+commercial-solar-installers,Quanta Services,4,55,0.073,2,3,0,0,0,1
+commercial-solar-installers,Moss,4,55,0.073,3,2,0,0,1,1
+commercial-solar-installers,McCarthy Building Companies,4,55,0.073,3,2,0,0,1,1
+commercial-solar-installers,Black & Veatch,4,55,0.073,3,2,0,0,1,1
+commercial-solar-installers,PowerFlex,4,55,0.073,2,2,2,0,0,0
+commercial-solar-installers,M Bar C Construction,4,55,0.073,3,1,0,2,1,0
+commercial-solar-installers,Lightsource bp,4,55,0.073,2,0,0,0,3,1
+commercial-solar-installers,Paradise Energy Solutions,4,55,0.073,2,1,0,0,0,3
+commercial-solar-installers,Borrego,4,55,0.073,1,0,4,0,0,0
+commercial-solar-installers,Primoris Renewable Energy,4,55,0.073,2,3,0,0,0,1
+commercial-solar-installers,ForeFront Power,3,55,0.055,1,0,3,0,0,0
+commercial-solar-installers,Tesla Energy,3,55,0.055,2,0,1,0,0,2
+commercial-solar-installers,Solar Energy Systems,3,55,0.055,2,2,0,0,1,0
+commercial-solar-installers,Tata Power Solar,3,55,0.055,2,1,2,0,0,0
+commercial-solar-installers,CS Energy,3,55,0.055,2,0,0,0,1,2
+commercial-solar-installers,Stellar Solar,3,55,0.055,3,1,0,0,1,1
+commercial-solar-installers,Solar Optimum,3,55,0.055,3,0,1,0,1,1
+commercial-solar-installers,Sustainable Capital Finance,3,55,0.055,3,1,1,0,0,1
+commercial-solar-installers,Good Faith Energy,3,55,0.055,3,1,0,1,0,1
+commercial-solar-installers,GRID Alternatives,3,55,0.055,3,0,1,1,0,1
+commercial-solar-installers,Solar Liberty,3,55,0.055,3,1,0,1,0,1
+commercial-solar-installers,SunVest Solar,2,55,0.036,2,1,1,0,0,0
+commercial-solar-installers,Greenskies Clean Energy,2,55,0.036,2,1,0,1,0,0
+commercial-solar-installers,MBL-Energy,2,55,0.036,2,0,1,1,0,0
+commercial-solar-installers,ENGIE North America,2,55,0.036,2,0,1,0,1,0
+commercial-solar-installers,Trinity Solar,2,55,0.036,2,0,0,0,1,1
+commercial-solar-installers,General Energy Corporation,2,55,0.036,1,2,0,0,0,0
+commercial-solar-installers,OneWorld Solar,2,55,0.036,1,2,0,0,0,0
+commercial-solar-installers,EDF Renewables,2,55,0.036,1,0,2,0,0,0
+commercial-solar-installers,Sterling and Wilson Renewable Energy,2,55,0.036,2,1,1,0,0,0
+commercial-solar-installers,Mahindra Susten,2,55,0.036,1,0,2,0,0,0
+commercial-solar-installers,Core Development Group,2,55,0.036,1,0,0,0,0,2
+commercial-solar-installers,Nexamp,2,55,0.036,2,1,1,0,0,0
+commercial-solar-installers,Baker Electric,2,55,0.036,1,2,0,0,0,0
+commercial-solar-installers,Coldwell Energy,2,55,0.036,2,1,1,0,0,0
+commercial-solar-installers,Plankton Energy,2,55,0.036,1,2,0,0,0,0
+commercial-solar-installers,REC Solar,2,55,0.036,2,0,1,0,0,1
+commercial-solar-installers,Sunrun,2,55,0.036,1,0,0,0,2,0
+commercial-solar-installers,Inovateus Solar,2,55,0.036,2,1,0,0,0,1
+commercial-solar-installers,Rosendin Electric,2,55,0.036,2,0,0,0,1,1
+commercial-solar-installers,Kiewit Energy Group,2,55,0.036,2,1,0,0,0,1
+commercial-solar-installers,Longhorn Solar,2,55,0.036,2,0,1,0,1,0
+commercial-solar-installers,Big Sun Solar,2,55,0.036,2,0,0,1,0,1
+commercial-solar-installers,Sunshine Renewable Solutions,2,55,0.036,2,0,0,0,1,1
+commercial-solar-installers,Sun Tribe Solar,2,55,0.036,1,2,0,0,0,0
+commercial-solar-installers,GoGreen Solutions,2,55,0.036,1,2,0,0,0,0
+commercial-solar-installers,PPM Solar,2,55,0.036,2,1,0,1,0,0
+commercial-solar-installers,Ferrius Energy,2,55,0.036,1,2,0,0,0,0
+commercial-solar-installers,Arevon Energy,2,55,0.036,2,0,0,0,1,1
+commercial-solar-installers,Commercial Solar Guy,2,55,0.036,2,1,1,0,0,0
+commercial-solar-installers,Boston Solar,2,55,0.036,2,0,0,1,0,1
+commercial-solar-installers,Primoris Services Corporation,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,Pine Energy,1,55,0.018,1,0,0,1,0,0
+commercial-solar-installers,Helix Electric,1,55,0.018,1,0,0,1,0,0
+commercial-solar-installers,Elite Electric,1,55,0.018,1,0,0,1,0,0
+commercial-solar-installers,AMS Renewable Energy,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,Spear Commercial & Industrial,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,TotalEnergies,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Centrica,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Waaree RTL,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Waaree Energies,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,BayWa r.e.,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Enel X,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,SunPeak,1,55,0.018,1,0,0,0,1,0
+commercial-solar-installers,JinkoSolar,1,55,0.018,1,0,0,0,1,0
+commercial-solar-installers,Qcells,1,55,0.018,1,0,0,0,1,0
+commercial-solar-installers,Canadian Solar,1,55,0.018,1,0,0,0,1,0
+commercial-solar-installers,Promise Energy,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,Sustineo Solar,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,NRG Clean Power,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Sun Solar Energy Solutions,1,55,0.018,1,0,0,1,0,0
+commercial-solar-installers,Sun Solar - Fresno,1,55,0.018,1,0,0,1,0,0
+commercial-solar-installers,Sun Solar - Acton,1,55,0.018,1,0,0,1,0,0
+commercial-solar-installers,Solar Negotiators,1,55,0.018,1,0,0,0,1,0
+commercial-solar-installers,OC Solar,1,55,0.018,1,0,0,0,1,0
+commercial-solar-installers,Solarponics,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,Ambrose Solar,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,NRG Energy,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,Clearway Energy Group,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,Onyx Renewable Partners,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,Solect Energy,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Project Solar,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,Jakson Green,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,Larsen & Toubro,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,ACE Solar,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Motive Energy,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Rayzon Green,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Vikram Solar,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,RenewX InfraTech,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Zodiac Energy,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Hypower,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,JMS Energy,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,AUI Partners,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,Axis Solar,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,Holt Renewables,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,South Texas Solar Systems,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,Kosmos Solar,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Texas Solar Guys,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,ARCO,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Murray Power Solutions,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Faith Technologies,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,512 Solar,1,55,0.018,1,0,0,1,0,0
+commercial-solar-installers,Lighthouse Solar,1,55,0.018,1,0,0,1,0,0
+commercial-solar-installers,Solar CenTex,1,55,0.018,1,0,0,1,0,0
+commercial-solar-installers,Alba Energy,1,55,0.018,1,0,0,0,1,0
+commercial-solar-installers,Solar SME,1,55,0.018,1,0,0,0,1,0
+commercial-solar-installers,NATiVE Solar,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,Madison Energy Infrastructure,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,CollectiveSun,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,Pacific Edge Electric & Solar,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Sunpath Solar,1,55,0.018,1,0,0,1,0,0
+commercial-solar-installers,Renu Energy Solutions,1,55,0.018,1,0,0,0,1,0
+commercial-solar-installers,NC Solar Now,1,55,0.018,1,0,0,0,1,0
+commercial-solar-installers,SCF,1,55,0.018,1,0,0,0,1,0
+commercial-solar-installers,StraightUp Solar,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,1 Source Solar,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,TerraSol Energies,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,Del Sol Energy,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,Greenworks,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,Commonwealth Power,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,NovaSource Power Services,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,NewGen,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Solar Energy Solutions,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,McKinstry,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,Expert Solar Pros USA,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,Kilo Hollow Energy,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,LUX Energy Developers,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,Verde Solutions,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,New Leaf Energy,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Solar Energy World,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,SolarSense UK,1,55,0.018,1,0,0,1,0,0
+commercial-solar-installers,GSL Energy Battery,1,55,0.018,1,0,0,1,0,0
+commercial-solar-installers,Independent Power,1,55,0.018,1,0,0,0,1,0
+commercial-solar-installers,IllumiGEN,1,55,0.018,1,0,0,0,1,0
+commercial-solar-installers,HES Renewables,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,Synergy Power,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,Sun Light & Power,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,ThreeCo,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,TXEN Solar,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,Velo Solar,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,BiG Energy,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,ECS Energy,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,ReVision Energy,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Dynamic Energy,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Altus Power,1,55,0.018,1,0,0,0,1,0
+commercial-solar-installers,EmPower Solar,1,55,0.018,1,0,0,0,1,0
+commercial-solar-installers,Sunergy Solutions,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,RWE Americas,1,55,0.018,1,0,0,0,0,1
+commercial-solar-installers,Cannon Solar,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,Reliant Solar,1,55,0.018,1,1,0,0,0,0
+commercial-solar-installers,Pivot Energy,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,King Energy,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,Sol Systems,1,55,0.018,1,0,1,0,0,0
+commercial-solar-installers,CalSolar,1,55,0.018,1,0,0,0,0,1
+peo-providers,ADP TotalSource,50,58,0.862,5,11,10,9,11,9
+peo-providers,Justworks,47,58,0.810,5,10,9,9,8,11
+peo-providers,TriNet,44,58,0.759,5,10,9,9,8,8
+peo-providers,Insperity,40,58,0.690,5,11,7,7,8,7
+peo-providers,Rippling,39,58,0.672,5,7,11,3,9,9
+peo-providers,Paychex,26,58,0.448,5,9,1,7,5,4
+peo-providers,Deel,10,58,0.172,4,3,4,1,0,2
+peo-providers,CoAdvantage,7,58,0.121,5,2,1,1,1,2
+peo-providers,G&A Partners,7,58,0.121,4,3,0,1,2,1
+peo-providers,Sequoia One,6,58,0.103,4,1,1,0,2,2
+peo-providers,Engage PEO,4,58,0.069,3,1,0,2,1,0
+peo-providers,Gusto,3,58,0.052,3,0,1,1,1,0
+peo-providers,BBSI,3,58,0.052,3,1,1,0,0,1
+peo-providers,Infiniti HR,3,58,0.052,3,0,0,1,1,1
+peo-providers,XcelHR,1,58,0.017,1,0,0,1,0,0
+peo-providers,Penbrothers,1,58,0.017,1,0,0,1,0,0
+peo-providers,Circa Logica Group,1,58,0.017,1,0,0,1,0,0
+peo-providers,InCorp Philippines,1,58,0.017,1,0,0,1,0,0
+peo-providers,TeamDev360 Outsourcing,1,58,0.017,1,0,0,1,0,0
+peo-providers,AmCheck,1,58,0.017,1,0,1,0,0,0
+peo-providers,Modern HR,1,58,0.017,1,0,1,0,0,0
+peo-providers,Insentra,1,58,0.017,1,0,0,1,0,0
+peo-providers,Yourshore,1,58,0.017,1,0,0,1,0,0
+peo-providers,Remofirst,1,58,0.017,1,0,0,1,0,0
+peo-providers,Scion Staffing,1,58,0.017,1,0,0,1,0,0
+peo-providers,Russell Tobin,1,58,0.017,1,0,0,1,0,0
+peo-providers,HRDelivered,1,58,0.017,1,0,0,0,0,1
+peo-providers,EquityHR,1,58,0.017,1,0,0,0,0,1
+peo-providers,VensureHR,1,58,0.017,1,0,0,0,0,1
+peo-providers,FrankCrum,1,58,0.017,1,0,1,0,0,0
+peo-providers,eESI,1,58,0.017,1,0,1,0,0,0
+peo-providers,SPLI,1,58,0.017,1,0,1,0,0,0
+peo-providers,Vested HR,1,58,0.017,1,0,1,0,0,0
+peo-providers,GMS,1,58,0.017,1,0,0,0,1,0
+peo-providers,Vensure Employer Services,1,58,0.017,1,0,1,0,0,0
+peo-providers,RemotePeople,1,58,0.017,1,0,0,1,0,0
+peo-providers,AlphaStaff,1,58,0.017,1,0,0,1,0,0
+freight-brokers,C.H. Robinson,47,58,0.810,5,10,11,6,10,10
+freight-brokers,Echo Global Logistics,37,58,0.638,5,8,11,2,10,6
+freight-brokers,Total Quality Logistics,32,58,0.552,5,9,6,3,7,7
+freight-brokers,RXO,19,58,0.328,5,4,6,2,5,2
+freight-brokers,Uber Freight,16,58,0.276,5,4,4,2,4,2
+freight-brokers,Worldwide Express (WWEX Group),15,58,0.259,5,3,3,1,4,4
+freight-brokers,Landstar System,14,58,0.241,5,4,3,1,5,1
+freight-brokers,J.B. Hunt,13,58,0.224,5,3,2,2,3,3
+freight-brokers,Coyote Logistics,12,58,0.207,5,2,5,2,1,2
+freight-brokers,Arrive Logistics,11,58,0.190,4,4,3,3,0,1
+freight-brokers,ArcBest,7,58,0.121,3,0,0,1,4,2
+freight-brokers,Hub Group,7,58,0.121,5,1,1,1,1,3
+freight-brokers,Allen Lund Company,7,58,0.121,3,3,0,3,0,1
+freight-brokers,Warp,7,58,0.121,4,1,3,2,0,1
+freight-brokers,Schneider,6,58,0.103,5,2,1,1,1,1
+freight-brokers,Direct Drive Logistics,6,58,0.103,3,1,0,2,0,3
+freight-brokers,MODE Transportation,5,58,0.086,4,2,1,1,0,1
+freight-brokers,Loadsmart,5,58,0.086,4,1,0,1,1,2
+freight-brokers,Redhawk Logistics,5,58,0.086,3,2,1,2,0,0
+freight-brokers,Redwood Logistics,4,58,0.069,2,3,0,1,0,0
+freight-brokers,Mode Global,4,58,0.069,3,2,1,1,0,0
+freight-brokers,Freightquote,4,58,0.069,3,0,2,0,1,1
+freight-brokers,Flexport,4,58,0.069,3,1,1,2,0,0
+freight-brokers,Freightos,4,58,0.069,3,0,1,2,1,0
+freight-brokers,Priority1,3,58,0.052,3,1,1,0,0,1
+freight-brokers,GlobalTranz,3,58,0.052,3,0,1,1,0,1
+freight-brokers,XPO,3,58,0.052,2,0,0,2,0,1
+freight-brokers,Trinity Logistics,3,58,0.052,3,0,1,1,1,0
+freight-brokers,Convoy Logistics,3,58,0.052,1,0,0,3,0,0
+freight-brokers,FreightCenter,3,58,0.052,3,1,1,0,0,1
+freight-brokers,XPO Logistics,3,58,0.052,2,0,0,0,1,2
+freight-brokers,RLS Logistics,3,58,0.052,3,1,1,0,1,0
+freight-brokers,uShip,3,58,0.052,3,1,1,1,0,0
+freight-brokers,Nuvocargo,3,58,0.052,3,1,1,1,0,0
+freight-brokers,ATS Logistics,2,58,0.034,1,0,2,0,0,0
+freight-brokers,Ryder,2,58,0.034,2,0,1,0,0,1
+freight-brokers,Unishippers,2,58,0.034,2,1,1,0,0,0
+freight-brokers,Flock Freight,2,58,0.034,1,0,2,0,0,0
+freight-brokers,Bay & Bay Transportation,2,58,0.034,2,1,0,1,0,0
+freight-brokers,NFI Industries,2,58,0.034,2,0,1,0,1,0
+freight-brokers,Nolan Transportation Group,2,58,0.034,1,0,2,0,0,0
+freight-brokers,Gebrüder Weiss,2,58,0.034,2,0,0,1,0,1
+freight-brokers,Mexicom Logistics,2,58,0.034,2,0,0,0,1,1
+freight-brokers,SeaRates,2,58,0.034,2,0,1,1,0,0
+freight-brokers,FreightPlus,1,58,0.017,1,1,0,0,0,0
+freight-brokers,RXO Logistics,1,58,0.017,1,0,1,0,0,0
+freight-brokers,Fall River Express,1,58,0.017,1,0,0,1,0,0
+freight-brokers,Bay & Bay,1,58,0.017,1,0,0,1,0,0
+freight-brokers,Burris Logistics,1,58,0.017,1,0,0,1,0,0
+freight-brokers,ShipperGuide,1,58,0.017,1,0,0,0,0,1
+freight-brokers,Triple T Transport,1,58,0.017,1,0,0,0,0,1
+freight-brokers,White Wolf Logistics,1,58,0.017,1,1,0,0,0,0
+freight-brokers,RCS Freight Services,1,58,0.017,1,1,0,0,0,0
+freight-brokers,Union Logistics,1,58,0.017,1,1,0,0,0,0
+freight-brokers,FitzMark,1,58,0.017,1,0,0,0,0,1
+freight-brokers,Choptank Transport,1,58,0.017,1,1,0,0,0,0
+freight-brokers,Iironsteadfreight.com,1,58,0.017,1,1,0,0,0,0
+freight-brokers,H&M Bay,1,58,0.017,1,0,1,0,0,0
+freight-brokers,NTG,1,58,0.017,1,0,0,0,0,1
+freight-brokers,Truckverse,1,58,0.017,1,0,0,0,0,1
+freight-brokers,Associated Logistics Group,1,58,0.017,1,0,0,0,0,1
+freight-brokers,Atlantic Logistics,1,58,0.017,1,0,0,0,0,1
+freight-brokers,PLS Logistics Services,1,58,0.017,1,1,0,0,0,0
+freight-brokers,Command Transportation,1,58,0.017,1,1,0,0,0,0
+freight-brokers,Sheer Logistics,1,58,0.017,1,0,0,1,0,0
+freight-brokers,SPI Logistics,1,58,0.017,1,0,0,1,0,0
+freight-brokers,ShipTLI,1,58,0.017,1,0,0,0,0,1
+freight-brokers,BR Williams Trucking,1,58,0.017,1,0,0,0,0,1
+freight-brokers,Keller Freight Solutions,1,58,0.017,1,0,0,0,0,1
+freight-brokers,First Frontier Logistics,1,58,0.017,1,0,1,0,0,0
+freight-brokers,Parcel International,1,58,0.017,1,0,0,1,0,0
+freight-brokers,Freight Sidekick,1,58,0.017,1,1,0,0,0,0
+freight-brokers,FreightPros,1,58,0.017,1,0,1,0,0,0
+freight-brokers,FreightRun,1,58,0.017,1,0,0,0,0,1
+freight-brokers,Packer Freight,1,58,0.017,1,0,0,0,0,1
+freight-brokers,Logistics Plus,1,58,0.017,1,0,1,0,0,0
+freight-brokers,Sunset Transportation,1,58,0.017,1,0,1,0,0,0
+freight-brokers,TFI International,1,58,0.017,1,0,1,0,0,0
+freight-brokers,CFI,1,58,0.017,1,0,1,0,0,0
+freight-brokers,Freight-Tec,1,58,0.017,1,0,0,0,1,0
+freight-brokers,BlueGrace Logistics,1,58,0.017,1,0,0,0,0,1
+freight-brokers,CAP Logistics,1,58,0.017,1,0,0,0,0,1
+freight-brokers,Armstrong Transport Group,1,58,0.017,1,1,0,0,0,0
+freight-brokers,ITS Logistics,1,58,0.017,1,1,0,0,0,0
+freight-brokers,BNSF Logistics,1,58,0.017,1,0,0,1,0,0
+freight-brokers,KAG Logistics,1,58,0.017,1,0,0,1,0,0
+freight-brokers,Yusen Logistics,1,58,0.017,1,0,0,1,0,0
+freight-brokers,England Logistics,1,58,0.017,1,0,0,1,0,0
+freight-brokers,Travero,1,58,0.017,1,1,0,0,0,0
+freight-brokers,Aries Freight Systems,1,58,0.017,1,1,0,0,0,0
+freight-brokers,J.B. Hunt Transport Services 360,1,58,0.017,1,1,0,0,0,0
+freight-brokers,C.H. Robinson Navisphere,1,58,0.017,1,1,0,0,0,0
+freight-brokers,Amazon Freight,1,58,0.017,1,1,0,0,0,0
+freight-brokers,Emerge,1,58,0.017,1,0,1,0,0,0
+freight-brokers,cargo.one,1,58,0.017,1,0,0,1,0,0
+freight-brokers,iContainers,1,58,0.017,1,0,0,1,0,0
+freight-brokers,Easyship,1,58,0.017,1,0,0,1,0,0
+freight-brokers,XPO Connect via XPO,1,58,0.017,1,0,0,0,1,0
+industrial-automation-system-integrators,JR Automation,16,56,0.286,5,2,4,1,6,3
+industrial-automation-system-integrators,RoviSys,14,56,0.250,5,2,4,1,3,4
+industrial-automation-system-integrators,E Tech Group,13,56,0.232,4,3,5,0,3,2
+industrial-automation-system-integrators,MAVERICK Technologies,10,56,0.179,5,3,4,1,1,1
+industrial-automation-system-integrators,Rockwell Automation,10,56,0.179,4,4,1,0,2,3
+industrial-automation-system-integrators,Siemens,10,56,0.179,4,4,1,0,2,3
+industrial-automation-system-integrators,Emerson,8,56,0.143,4,3,1,0,2,2
+industrial-automation-system-integrators,Prime Controls,7,56,0.125,4,2,2,0,2,1
+industrial-automation-system-integrators,Quad Plus,7,56,0.125,5,1,2,1,1,2
+industrial-automation-system-integrators,Honeywell Intelligrated,7,56,0.125,4,3,2,1,0,1
+industrial-automation-system-integrators,Wunderlich-Malec Engineering,6,56,0.107,3,1,0,0,3,2
+industrial-automation-system-integrators,Schneider Electric,6,56,0.107,5,2,1,1,1,1
+industrial-automation-system-integrators,Dematic,6,56,0.107,5,2,1,1,1,1
+industrial-automation-system-integrators,FANUC,6,56,0.107,4,2,1,0,1,2
+industrial-automation-system-integrators,Universal Robots,6,56,0.107,3,0,1,0,2,3
+industrial-automation-system-integrators,Cognex,6,56,0.107,5,2,1,1,1,1
+industrial-automation-system-integrators,Patti Engineering,5,56,0.089,3,0,3,1,1,0
+industrial-automation-system-integrators,Barry-Wehmiller Design Group,5,56,0.089,4,1,1,0,2,1
+industrial-automation-system-integrators,Bastian Solutions,5,56,0.089,3,1,3,1,0,0
+industrial-automation-system-integrators,Genesis Systems Group,5,56,0.089,3,2,0,1,2,0
+industrial-automation-system-integrators,Swisslog,5,56,0.089,5,1,1,1,1,1
+industrial-automation-system-integrators,Thermo Systems,4,56,0.071,3,1,2,1,0,0
+industrial-automation-system-integrators,ATS Automation,4,56,0.071,3,2,1,0,1,0
+industrial-automation-system-integrators,Matrix Technologies,4,56,0.071,3,1,2,0,1,0
+industrial-automation-system-integrators,Acieta,4,56,0.071,2,3,0,1,0,0
+industrial-automation-system-integrators,KUKA,4,56,0.071,3,2,1,0,0,1
+industrial-automation-system-integrators,Midwest Engineered Systems,4,56,0.071,4,0,1,1,1,1
+industrial-automation-system-integrators,Standard Bots,4,56,0.071,2,0,0,0,1,3
+industrial-automation-system-integrators,ABB,4,56,0.071,3,1,0,0,1,2
+industrial-automation-system-integrators,Vanderlande,4,56,0.071,4,1,1,1,0,1
+industrial-automation-system-integrators,Andritz,3,56,0.054,3,1,0,1,0,1
+industrial-automation-system-integrators,Bachelor Controls,3,56,0.054,2,0,2,1,0,0
+industrial-automation-system-integrators,JLS Automation,3,56,0.054,3,1,0,1,0,1
+industrial-automation-system-integrators,Yaskawa,3,56,0.054,2,2,0,0,0,1
+industrial-automation-system-integrators,Omron,3,56,0.054,3,0,0,1,1,1
+industrial-automation-system-integrators,Huffman Engineering,3,56,0.054,3,0,1,1,1,0
+industrial-automation-system-integrators,KNAPP,3,56,0.054,3,1,0,1,1,0
+industrial-automation-system-integrators,Daifuku,3,56,0.054,3,0,1,1,1,0
+industrial-automation-system-integrators,Cybertrol Engineering,3,56,0.054,3,1,0,0,1,1
+industrial-automation-system-integrators,Flexware Innovation,3,56,0.054,2,0,1,0,2,0
+industrial-automation-system-integrators,Doosan,3,56,0.054,3,0,1,0,1,1
+industrial-automation-system-integrators,Keyence Corporation of America,3,56,0.054,3,1,0,1,0,1
+industrial-automation-system-integrators,Integro Technologies,3,56,0.054,3,1,1,1,0,0
+industrial-automation-system-integrators,Grantek,2,56,0.036,2,1,0,0,0,1
+industrial-automation-system-integrators,Orise,2,56,0.036,2,0,1,1,0,0
+industrial-automation-system-integrators,General Control Systems,2,56,0.036,2,0,1,0,0,1
+industrial-automation-system-integrators,Optimation,2,56,0.036,1,0,0,2,0,0
+industrial-automation-system-integrators,Vertech,2,56,0.036,1,0,0,0,0,2
+industrial-automation-system-integrators,EPIC Systems,2,56,0.036,2,0,1,0,0,1
+industrial-automation-system-integrators,Concept Systems,2,56,0.036,1,0,2,0,0,0
+industrial-automation-system-integrators,ProMach,2,56,0.036,2,0,1,1,0,0
+industrial-automation-system-integrators,Syntegon,2,56,0.036,2,0,1,1,0,0
+industrial-automation-system-integrators,Tetra Pak,2,56,0.036,2,0,0,1,1,0
+industrial-automation-system-integrators,Krones,2,56,0.036,2,0,0,1,1,0
+industrial-automation-system-integrators,RMH Systems,2,56,0.036,1,0,0,0,0,2
+industrial-automation-system-integrators,Kaufman Engineered Systems,2,56,0.036,2,0,1,0,0,1
+industrial-automation-system-integrators,Matrix Design LLC,2,56,0.036,2,1,0,0,0,1
+industrial-automation-system-integrators,Wauseon Machine,2,56,0.036,1,2,0,0,0,0
+industrial-automation-system-integrators,SCADAware,2,56,0.036,2,0,1,0,1,0
+industrial-automation-system-integrators,Yokogawa Electric,2,56,0.036,2,1,0,0,0,1
+industrial-automation-system-integrators,Beckhoff Automation,2,56,0.036,2,1,0,0,0,1
+industrial-automation-system-integrators,FORTNA,2,56,0.036,2,1,1,0,0,0
+industrial-automation-system-integrators,SSI SCHÄFER,2,56,0.036,2,1,0,1,0,0
+industrial-automation-system-integrators,DMW&H,2,56,0.036,2,0,0,1,0,1
+industrial-automation-system-integrators,Interstates,2,56,0.036,1,2,0,0,0,0
+industrial-automation-system-integrators,"Polytron, Inc.",2,56,0.036,2,1,0,0,0,1
+industrial-automation-system-integrators,ECS Solutions,2,56,0.036,2,1,0,0,1,0
+industrial-automation-system-integrators,Automatic Systems Company,2,56,0.036,2,0,1,1,0,0
+industrial-automation-system-integrators,Mangan Inc,2,56,0.036,2,0,1,0,1,0
+industrial-automation-system-integrators,SAGE Automation,2,56,0.036,2,1,0,0,0,1
+industrial-automation-system-integrators,ATS Corporation,2,56,0.036,1,0,0,0,2,0
+industrial-automation-system-integrators,Apex Motion Control,2,56,0.036,1,0,0,0,2,0
+industrial-automation-system-integrators,Vention,2,56,0.036,2,0,1,0,1,0
+industrial-automation-system-integrators,ATC Automation,2,56,0.036,2,0,1,1,0,0
+industrial-automation-system-integrators,AIS Technologies Group,2,56,0.036,2,0,1,0,0,1
+industrial-automation-system-integrators,Körber Supply Chain,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,ReAutomation,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Corso Systems,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Verance,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Wes-Tech Automation Solutions,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,Riverside Automation,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,Tri-Power Design,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,Bent River Machine,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,Clearpack,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,JMP Solutions,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,BW Packaging,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Premier Automation,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,MULTIVAC,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,Ishida,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,Sidel,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,IMA,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,Coesia,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,GEA,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,Delkor Systems,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,GEA Group,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,Integrated Packaging Machinery,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,Kraken Automation,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,Wayne Automation,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,Sewtec Automation,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,ATI Industrial Automation,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Eisenmann,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Motion Controls Robotics,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Stäubli,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,EVS,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Wynright,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Capital Industries,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Keller Technology Corporation,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,KEPAR,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Jabil,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,RNA Automation Limited,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,Motoman Robotics,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,MWES,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,BOZHON Precision,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,Shanghai STEP Robotics,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,EFORT Intelligent Equipment,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,JH Botts,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,Axis Automation,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,RAMTEC,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,"Valley Automation, Inc",1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Systems East Inc,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,IMACS,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Century Control Systems,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Fairwinds Automation,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Trimax Systems,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,CLX Engineering,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,ENTRUST Solutions Group,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Atlas OT,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Revere Control Systems,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,Tesco Controls,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,QDS Systems,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,Control Associates,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,ACI Controls,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Axis Engineering,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,South Shore Controls,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Direct Automation,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Wood,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,Live Automation,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,Bosch Rexroth,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,enVista,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Kuecker Pulse Integration,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,MHS Global,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Toyota Automated Logistics,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Hy-Tek Intralogistics,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,KPI Solutions,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Numina Group,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,ControlPoint,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Systems Automated,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,TGW,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,Murata Machinery,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,Beumer Group,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,E80 Group,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,Geek+,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,Element Logic,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,AutoStore ecosystem,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,SSI Schaefer,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,TGW Logistics Group,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,Symbotic,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,Conveyco,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,FloStor,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,Industrial System Integrators,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,Vector Automation,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,Malisko Engineering,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,MartinCSI,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,NorthWind Technical Services,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Cornerstone Automation Systems,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,TEC Systems Group,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Command Automation,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,PFM Integrators,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,Control System Integrators,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,DMC Engineering,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,Applied Control Engineering,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Logical Systems,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Convergence Controls & Engineering,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Control Technology International,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,CSIA,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,FEN Engineering,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Skellig Automation,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Körber,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Critical Manufacturing,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Zenith Technologies,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,CAI,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Premier System Integrators,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,ATS Global,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,DT Engineering,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,EOSYS,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,DMC,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Horner Automation,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,Logicon Technosolutions,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,Cobot Team,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Solid Automation,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Mid Atlantic Machinery,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,EasyRobotics,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,APT Manufacturing,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,Cross Company Automation,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,ONExia,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,Automation NTH,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,Adept Technology,1,56,0.018,1,1,0,0,0,0
+industrial-automation-system-integrators,Data Science Automation,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Peak Technologies,1,56,0.018,1,0,1,0,0,0
+industrial-automation-system-integrators,Stemmer Imaging,1,56,0.018,1,0,0,1,0,0
+industrial-automation-system-integrators,Computrols,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,Pyramid Solutions,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,MVision,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,Industrial Vision Integration,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,Shelby Design & Engineering,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,Hy-Tek Digital Integration,1,56,0.018,1,0,0,0,1,0
+industrial-automation-system-integrators,Industrial Robotix,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,Intec Automation,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,LMI Technologies,1,56,0.018,1,0,0,0,0,1
+industrial-automation-system-integrators,Carnegie Robotics,1,56,0.018,1,0,0,0,0,1
+executive-search-firms-tech-b2b,Spencer Stuart,35,57,0.614,5,9,8,1,9,8
+executive-search-firms-tech-b2b,Heidrick & Struggles,34,57,0.596,5,9,8,1,10,6
+executive-search-firms-tech-b2b,Korn Ferry,32,57,0.561,5,8,7,1,9,7
+executive-search-firms-tech-b2b,True Search,22,57,0.386,5,6,3,2,6,5
+executive-search-firms-tech-b2b,Russell Reynolds Associates,22,57,0.386,4,7,7,0,2,6
+executive-search-firms-tech-b2b,Talentfoot,21,57,0.368,5,2,5,4,5,5
+executive-search-firms-tech-b2b,Egon Zehnder,19,57,0.333,5,6,5,1,3,4
+executive-search-firms-tech-b2b,Daversa Partners,17,57,0.298,5,4,5,2,4,2
+executive-search-firms-tech-b2b,Cowen Partners,16,57,0.281,4,0,4,6,1,5
+executive-search-firms-tech-b2b,Riviera Partners,16,57,0.281,5,4,4,3,3,2
+executive-search-firms-tech-b2b,Christian & Timbers,13,57,0.228,4,5,2,4,0,2
+executive-search-firms-tech-b2b,Bespoke Partners,12,57,0.211,5,2,5,2,1,2
+executive-search-firms-tech-b2b,JM Search,12,57,0.211,5,3,1,1,2,5
+executive-search-firms-tech-b2b,SPMB,8,57,0.140,4,3,2,0,2,1
+executive-search-firms-tech-b2b,ON Partners,8,57,0.140,4,3,1,0,3,1
+executive-search-firms-tech-b2b,UltraTalent,5,57,0.088,2,0,1,4,0,0
+executive-search-firms-tech-b2b,Heller Search Associates,4,57,0.070,2,0,1,3,0,0
+executive-search-firms-tech-b2b,Crist|Kolder Associates,4,57,0.070,3,1,2,0,0,1
+executive-search-firms-tech-b2b,DHR Global,4,57,0.070,3,1,0,2,0,1
+executive-search-firms-tech-b2b,The Kas Group,3,57,0.053,3,1,1,0,0,1
+executive-search-firms-tech-b2b,Stanton Chase,3,57,0.053,3,0,1,1,1,0
+executive-search-firms-tech-b2b,Falcon Partners,3,57,0.053,3,1,1,1,0,0
+executive-search-firms-tech-b2b,Excelon Associates,3,57,0.053,3,1,1,0,0,1
+executive-search-firms-tech-b2b,Sales Talent Inc.,2,57,0.035,2,0,1,1,0,0
+executive-search-firms-tech-b2b,Peak Sales Recruiting,2,57,0.035,2,0,0,1,0,1
+executive-search-firms-tech-b2b,Pender & Howe,2,57,0.035,2,1,0,0,0,1
+executive-search-firms-tech-b2b,Intrinsic Executive Search,2,57,0.035,2,1,0,0,0,1
+executive-search-firms-tech-b2b,The Good Search,2,57,0.035,1,0,0,2,0,0
+executive-search-firms-tech-b2b,Recruiting from Scratch,2,57,0.035,2,1,1,0,0,0
+executive-search-firms-tech-b2b,Bolster,2,57,0.035,1,0,2,0,0,0
+executive-search-firms-tech-b2b,Caldwell Partners,2,57,0.035,2,0,0,0,1,1
+executive-search-firms-tech-b2b,Corsica Partners,2,57,0.035,1,0,2,0,0,0
+executive-search-firms-tech-b2b,Alpha Apex Group,2,57,0.035,1,0,0,2,0,0
+executive-search-firms-tech-b2b,Frontline Source Group,2,57,0.035,2,0,1,0,0,1
+executive-search-firms-tech-b2b,Talent Authority Partners,2,57,0.035,2,0,0,0,1,1
+executive-search-firms-tech-b2b,MarketPro,2,57,0.035,2,0,1,0,0,1
+executive-search-firms-tech-b2b,Selby Jennings,2,57,0.035,2,1,0,0,0,1
+executive-search-firms-tech-b2b,Excelsior Search,2,57,0.035,2,1,0,0,0,1
+executive-search-firms-tech-b2b,Harrington Starr,2,57,0.035,2,0,0,1,0,1
+executive-search-firms-tech-b2b,Storm2 Global,2,57,0.035,2,0,0,1,1,0
+executive-search-firms-tech-b2b,The Bowdoin Group,2,57,0.035,2,0,1,1,0,0
+executive-search-firms-tech-b2b,Captivate Talent,1,57,0.018,1,0,1,0,0,0
+executive-search-firms-tech-b2b,MSH Talent,1,57,0.018,1,0,1,0,0,0
+executive-search-firms-tech-b2b,Betts Recruiting,1,57,0.018,1,0,0,0,1,0
+executive-search-firms-tech-b2b,SalesTalent.com,1,57,0.018,1,0,0,0,0,1
+executive-search-firms-tech-b2b,Beacon Talent,1,57,0.018,1,0,0,0,0,1
+executive-search-firms-tech-b2b,Parker Remick,1,57,0.018,1,0,0,1,0,0
+executive-search-firms-tech-b2b,Harnham,1,57,0.018,1,0,0,1,0,0
+executive-search-firms-tech-b2b,DSG Global,1,57,0.018,1,0,0,1,0,0
+executive-search-firms-tech-b2b,Hunt Club,1,57,0.018,1,0,1,0,0,0
+executive-search-firms-tech-b2b,ON,1,57,0.018,1,0,0,0,1,0
+executive-search-firms-tech-b2b,Boyden,1,57,0.018,1,1,0,0,0,0
+executive-search-firms-tech-b2b,N2Growth,1,57,0.018,1,1,0,0,0,0
+executive-search-firms-tech-b2b,Vell Executive Search,1,57,0.018,1,0,0,0,0,1
+executive-search-firms-tech-b2b,Mission One,1,57,0.018,1,1,0,0,0,0
+executive-search-firms-tech-b2b,Cornerstone Search Associates,1,57,0.018,1,1,0,0,0,0
+executive-search-firms-tech-b2b,KSG Executive Search,1,57,0.018,1,1,0,0,0,0
+executive-search-firms-tech-b2b,Capital Futures,1,57,0.018,1,1,0,0,0,0
+executive-search-firms-tech-b2b,Periscope Search Group,1,57,0.018,1,1,0,0,0,0
+executive-search-firms-tech-b2b,Xtra Effort Solutions,1,57,0.018,1,1,0,0,0,0
+executive-search-firms-tech-b2b,Sourceable Recruiting,1,57,0.018,1,1,0,0,0,0
+executive-search-firms-tech-b2b,Artico Search,1,57,0.018,1,0,1,0,0,0
+executive-search-firms-tech-b2b,Emory Search,1,57,0.018,1,0,1,0,0,0
+executive-search-firms-tech-b2b,Scion Technology,1,57,0.018,1,0,0,1,0,0
+executive-search-firms-tech-b2b,Calibre One,1,57,0.018,1,0,0,0,1,0
+executive-search-firms-tech-b2b,Optimal Sales Search,1,57,0.018,1,0,0,0,0,1
+executive-search-firms-tech-b2b,Whiterock Partners,1,57,0.018,1,1,0,0,0,0
+executive-search-firms-tech-b2b,Alliance Recruitment Agency,1,57,0.018,1,0,0,1,0,0
+executive-search-firms-tech-b2b,ZRG Partners,1,57,0.018,1,0,0,0,1,0
+executive-search-firms-tech-b2b,Maitland Partners Executive Search,1,57,0.018,1,1,0,0,0,0
+executive-search-firms-tech-b2b,Acuity Executive Search Group,1,57,0.018,1,1,0,0,0,0
+executive-search-firms-tech-b2b,Marquee Staffing,1,57,0.018,1,0,1,0,0,0
+executive-search-firms-tech-b2b,Another Source,1,57,0.018,1,0,1,0,0,0
+executive-search-firms-tech-b2b,Go Fractional,1,57,0.018,1,0,1,0,0,0
+executive-search-firms-tech-b2b,Reid & Associates,1,57,0.018,1,0,1,0,0,0
+executive-search-firms-tech-b2b,Michael Page,1,57,0.018,1,0,1,0,0,0
+executive-search-firms-tech-b2b,Robert Half Executive Search,1,57,0.018,1,0,1,0,0,0
+executive-search-firms-tech-b2b,ReVerb,1,57,0.018,1,0,0,1,0,0
+executive-search-firms-tech-b2b,Pact & Partners,1,57,0.018,1,0,0,0,0,1
+executive-search-firms-tech-b2b,Jon Rosser Flat-Fee Executive Search,1,57,0.018,1,0,0,0,0,1
+executive-search-firms-tech-b2b,CarterBaldwin,1,57,0.018,1,0,1,0,0,0
+executive-search-firms-tech-b2b,Torch Group,1,57,0.018,1,0,1,0,0,0
+executive-search-firms-tech-b2b,MarketSearch,1,57,0.018,1,0,0,0,0,1
+executive-search-firms-tech-b2b,Bonell Ryan Executive Search,1,57,0.018,1,1,0,0,0,0
+executive-search-firms-tech-b2b,Nuovi,1,57,0.018,1,1,0,0,0,0
+executive-search-firms-tech-b2b,Bay Street Advisors,1,57,0.018,1,0,1,0,0,0
+executive-search-firms-tech-b2b,Excelsior Financial Technology Recruiters,1,57,0.018,1,0,1,0,0,0
+executive-search-firms-tech-b2b,D.S. Wolf Group International,1,57,0.018,1,0,1,0,0,0
+executive-search-firms-tech-b2b,Hanover,1,57,0.018,1,0,0,1,0,0
+executive-search-firms-tech-b2b,Grayhawk Search,1,57,0.018,1,0,0,1,0,0
+executive-search-firms-tech-b2b,Glocap Search,1,57,0.018,1,0,0,1,0,0
+executive-search-firms-tech-b2b,EC1 Partners,1,57,0.018,1,0,0,1,0,0
+executive-search-firms-tech-b2b,AC Lion,1,57,0.018,1,0,0,0,0,1
+executive-search-firms-tech-b2b,TGC Search,1,57,0.018,1,0,0,0,0,1
+executive-search-firms-tech-b2b,Frazer Jones,1,57,0.018,1,0,1,0,0,0
+executive-search-firms-tech-b2b,GattiHR,1,57,0.018,1,0,1,0,0,0
+saas-revenue-based-financing-lenders,Founderpath,44,55,0.800,5,7,11,6,10,10
+saas-revenue-based-financing-lenders,Lighter Capital,40,55,0.727,5,9,10,6,8,7
+saas-revenue-based-financing-lenders,Capchase,35,55,0.636,5,9,10,4,4,8
+saas-revenue-based-financing-lenders,SaaS Capital,34,55,0.618,5,7,10,4,7,6
+saas-revenue-based-financing-lenders,Pipe,19,55,0.345,5,7,7,2,1,2
+saas-revenue-based-financing-lenders,River SaaS Capital,18,55,0.327,4,2,6,0,3,7
+saas-revenue-based-financing-lenders,Hercules Capital,15,55,0.273,5,5,3,1,5,1
+saas-revenue-based-financing-lenders,Silicon Valley Bank,12,55,0.218,4,1,5,0,4,2
+saas-revenue-based-financing-lenders,TIMIA Capital,9,55,0.164,4,1,4,3,1,0
+saas-revenue-based-financing-lenders,Flow Capital,9,55,0.164,3,0,4,0,4,1
+saas-revenue-based-financing-lenders,Bigfoot Capital,9,55,0.164,3,3,4,0,0,2
+saas-revenue-based-financing-lenders,TriplePoint Capital,9,55,0.164,5,3,3,1,1,1
+saas-revenue-based-financing-lenders,Runway Growth Capital,9,55,0.164,4,3,4,0,1,1
+saas-revenue-based-financing-lenders,Horizon Technology Finance,8,55,0.145,4,2,3,0,2,1
+saas-revenue-based-financing-lenders,HSBC Innovation Banking,8,55,0.145,4,2,4,0,1,1
+saas-revenue-based-financing-lenders,Bridge Bank,8,55,0.145,3,2,5,0,0,1
+saas-revenue-based-financing-lenders,Decathlon Capital Partners,7,55,0.127,2,0,4,3,0,0
+saas-revenue-based-financing-lenders,Novel Capital,7,55,0.127,4,2,2,1,2,0
+saas-revenue-based-financing-lenders,Trinity Capital,7,55,0.127,4,3,1,0,2,1
+saas-revenue-based-financing-lenders,Stifel,7,55,0.127,3,0,4,0,2,1
+saas-revenue-based-financing-lenders,JPMorgan Chase,7,55,0.127,5,2,2,1,1,1
+saas-revenue-based-financing-lenders,Clearco,6,55,0.109,4,1,0,2,2,1
+saas-revenue-based-financing-lenders,First Citizens Bank,6,55,0.109,3,3,2,0,1,0
+saas-revenue-based-financing-lenders,Comerica Bank,6,55,0.109,4,0,2,1,1,2
+saas-revenue-based-financing-lenders,re:cap,5,55,0.091,4,1,2,1,0,1
+saas-revenue-based-financing-lenders,Live Oak Bank,5,55,0.091,3,1,3,0,0,1
+saas-revenue-based-financing-lenders,Efficient Capital Labs,4,55,0.073,2,1,3,0,0,0
+saas-revenue-based-financing-lenders,Element SaaS Finance,4,55,0.073,1,0,4,0,0,0
+saas-revenue-based-financing-lenders,Espresso Capital,4,55,0.073,2,0,2,0,2,0
+saas-revenue-based-financing-lenders,KeyBank,4,55,0.073,4,1,1,1,0,1
+saas-revenue-based-financing-lenders,Gilion,3,55,0.055,3,0,1,1,0,1
+saas-revenue-based-financing-lenders,Pacific Western Bank,3,55,0.055,2,0,2,1,0,0
+saas-revenue-based-financing-lenders,Western Technology Investment,3,55,0.055,3,0,1,1,0,1
+saas-revenue-based-financing-lenders,Customers Bank,3,55,0.055,3,1,0,0,1,1
+saas-revenue-based-financing-lenders,Golub Capital,3,55,0.055,3,1,1,0,0,1
+saas-revenue-based-financing-lenders,Wayflyer,2,55,0.036,1,0,0,2,0,0
+saas-revenue-based-financing-lenders,Kapitus,2,55,0.036,1,0,0,2,0,0
+saas-revenue-based-financing-lenders,Mercury,2,55,0.036,2,0,0,0,1,1
+saas-revenue-based-financing-lenders,East West Bank,2,55,0.036,2,1,0,0,1,0
+saas-revenue-based-financing-lenders,Huntington National Bank,2,55,0.036,2,1,1,0,0,0
+saas-revenue-based-financing-lenders,Bank of America,2,55,0.036,2,1,0,0,1,0
+saas-revenue-based-financing-lenders,Western Alliance Bank,2,55,0.036,2,1,0,0,1,0
+saas-revenue-based-financing-lenders,Oxford Finance,2,55,0.036,2,0,0,0,1,1
+saas-revenue-based-financing-lenders,Wells Fargo,2,55,0.036,2,1,0,0,0,1
+saas-revenue-based-financing-lenders,Monroe Capital,2,55,0.036,2,1,1,0,0,0
+saas-revenue-based-financing-lenders,Outfund,1,55,0.018,1,0,0,1,0,0
+saas-revenue-based-financing-lenders,Viceversa,1,55,0.018,1,0,0,1,0,0
+saas-revenue-based-financing-lenders,RevTek Capital,1,55,0.018,1,0,1,0,0,0
+saas-revenue-based-financing-lenders,J.P. Morgan Innovation Banking,1,55,0.018,1,0,1,0,0,0
+saas-revenue-based-financing-lenders,Anthropic,1,55,0.018,1,0,1,0,0,0
+saas-revenue-based-financing-lenders,CIBC Innovation Banking,1,55,0.018,1,0,1,0,0,0
+saas-revenue-based-financing-lenders,Mainsail Partners,1,55,0.018,1,0,1,0,0,0
+saas-revenue-based-financing-lenders,Volition Capital,1,55,0.018,1,0,1,0,0,0
+saas-revenue-based-financing-lenders,Elephant,1,55,0.018,1,0,1,0,0,0
+saas-revenue-based-financing-lenders,Hum Capital,1,55,0.018,1,0,0,0,1,0
+saas-revenue-based-financing-lenders,Ccoyotewealth.com,1,55,0.018,1,1,0,0,0,0
+saas-revenue-based-financing-lenders,Aventis Advisors,1,55,0.018,1,0,0,1,0,0
+saas-revenue-based-financing-lenders,Crestmont Capital,1,55,0.018,1,0,0,1,0,0
+saas-revenue-based-financing-lenders,Arc,1,55,0.018,1,1,0,0,0,0
+saas-revenue-based-financing-lenders,Parafin,1,55,0.018,1,0,0,1,0,0
+saas-revenue-based-financing-lenders,Liberis,1,55,0.018,1,0,0,1,0,0
+saas-revenue-based-financing-lenders,Onramp Funds,1,55,0.018,1,0,0,1,0,0
+saas-revenue-based-financing-lenders,Payability,1,55,0.018,1,0,0,1,0,0
+saas-revenue-based-financing-lenders,WTI,1,55,0.018,1,0,1,0,0,0
+saas-revenue-based-financing-lenders,BlackRock Growth Lending,1,55,0.018,1,0,1,0,0,0
+saas-revenue-based-financing-lenders,Columbia Lake Partners,1,55,0.018,1,0,1,0,0,0
+saas-revenue-based-financing-lenders,Partners for Growth,1,55,0.018,1,0,1,0,0,0
+saas-revenue-based-financing-lenders,Claret Capital,1,55,0.018,1,0,1,0,0,0
+saas-revenue-based-financing-lenders,Citibank,1,55,0.018,1,0,0,0,0,1
+saas-revenue-based-financing-lenders,Stripe Capital,1,55,0.018,1,0,0,0,0,1
+saas-revenue-based-financing-lenders,Levenue,1,55,0.018,1,0,0,0,0,1
+saas-revenue-based-financing-lenders,Ares Capital Corporation,1,55,0.018,1,1,0,0,0,0
+saas-revenue-based-financing-lenders,Antares Capital,1,55,0.018,1,1,0,0,0,0
+saas-revenue-based-financing-lenders,Twin Brook Capital Partners,1,55,0.018,1,1,0,0,0,0
+saas-revenue-based-financing-lenders,BMO Financial Group,1,55,0.018,1,1,0,0,0,0
+saas-revenue-based-financing-lenders,Byline Bank,1,55,0.018,1,1,0,0,0,0
+saas-revenue-based-financing-lenders,Newtek,1,55,0.018,1,1,0,0,0,0
+saas-revenue-based-financing-lenders,Symphony Technology Group,1,55,0.018,1,0,1,0,0,0
+saas-revenue-based-financing-lenders,Boopos,1,55,0.018,1,0,0,0,1,0
+saas-revenue-based-financing-lenders,Cerebro Capital,1,55,0.018,1,0,0,0,1,0
+saas-revenue-based-financing-lenders,Revelle Capital,1,55,0.018,1,0,0,0,0,1

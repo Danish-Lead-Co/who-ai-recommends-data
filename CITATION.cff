@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below and link to the study page."
+type: dataset
+title: "Who AI recommends: the firms ChatGPT, Gemini and Google AI name in 22 B2B categories"
+abstract: "Aggregate data from a study of 264 buyer questions in 22 B2B categories, asked once each on ChatGPT, Gemini, Microsoft Copilot, Google AI Mode and Google AI Overviews in October 2026 (US, English). Records which provider firms each answer named and which domains it cited."
+authors:
+  - name: "SourceRank AI"
+    website: "https://sourcerankai.com"
+  - family-names: "Jakobsen"
+    given-names: "Frederik"
+    affiliation: "SourceRank AI; Danish Lead Co"
+    website: "https://danishleadco.io"
+date-released: "2026-12-16"
+version: "2026-10"
+license: CC-BY-4.0
+url: "https://sourcerankai.com/research/who-ai-recommends/"
+repository-code: "https://github.com/Danish-Lead-Co/who-ai-recommends-data"
+keywords:
+  - "AI search"
+  - "answer engine optimization"
+  - "generative engine optimization"
+  - "AI visibility"
+  - "ChatGPT"
+  - "Gemini"
+  - "Microsoft Copilot"
+  - "Google AI Mode"
+  - "Google AI Overviews"
+  - "B2B"
+preferred-citation:
+  type: report
+  title: "Who AI recommends: the firms ChatGPT, Gemini and Google AI name in 22 B2B categories"
+  authors:
+    - name: "SourceRank AI"
+  year: 2026
+  month: 10
+  url: "https://sourcerankai.com/research/who-ai-recommends/"
